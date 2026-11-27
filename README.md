@@ -64,6 +64,7 @@ Os seis exemplos têm páginas próprias, com fontes e orientações. O conteúd
 
 ## Documentação
 
+- A base do glossário está em `data/glossario.json`. Execute `node scripts/gerar-glossario.mjs` após editar a base e `node scripts/gerar-glossario.mjs --check` para conferir a página gerada. As páginas citadas seguem a numeração física dos PDFs.
 - [`HANDOFF.md`](./HANDOFF.md) — modelo de dados, endpoints sugeridos e pontos de integração para o time de backend
 - [`design-qa.md`](./design-qa.md) — estado da implementação e verificações realizadas
 

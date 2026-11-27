@@ -1,5 +1,5 @@
 /* =========================================================================
-   Glossário: busca, filtro por categoria e por letra inicial, com
+   Glossário: busca, filtro por material e por letra inicial, com
    agrupamento alfabético.
    ========================================================================= */
 
@@ -12,32 +12,53 @@ if (termGrid) {
   const searchField = document.querySelector('#glossario-search');
   const form = document.querySelector('#glossario-form');
   const clearBtn = document.querySelector('#glossario-clear');
-  const chips = [...document.querySelectorAll('.chip[data-term-category]')];
+  const chips = [...document.querySelectorAll('[data-term-material-filter]')];
   const alphas = [...document.querySelectorAll('.alpha-btn')];
+  const countLabel = document.querySelector('#term-count-label');
 
-  const state = { q: '', categoria: '', inicial: '' };
-  const strip = (text) => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const state = { q: '', material: '', inicial: '' };
+  const normalize = (text) => text.toLowerCase().normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '').replace(/\s+/g, ' ').trim();
+  const searchable = new Map(terms.map(card => {
+    const parts = [card.querySelector('h3'), card.querySelector('.termo-definicao'), ...card.querySelectorAll('.termo-fonte dd')];
+    return [card, normalize(parts.map(part => part.textContent).join(' '))];
+  }));
+
+  function setActive(buttons, selected) {
+    buttons.forEach(button => {
+      const active = button === selected;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
 
   function apply() {
     let visiveis = 0;
+    const query = normalize(state.q).split(' ').filter(Boolean);
 
     terms.forEach((card) => {
-      const okCat = !state.categoria || card.dataset.termCategory === state.categoria;
+      const okMaterial = !state.material || card.dataset.termMaterial.split(' ').includes(state.material);
       const okIni = !state.inicial || card.dataset.termInitial === state.inicial;
-      const okBusca = !state.q || strip(card.textContent).includes(strip(state.q));
-      const ok = okCat && okIni && okBusca;
+      const okBusca = query.every(word => searchable.get(card).includes(word));
+      const ok = okMaterial && okIni && okBusca;
       card.hidden = !ok;
       if (ok) visiveis += 1;
     });
 
     // A faixa da letra some junto quando nenhum termo dela permanece visível
     grupos.forEach((grupo) => {
-      const temVisivel = [...grupo.querySelectorAll('.termo-card')].some((c) => !c.hidden);
-      grupo.hidden = !temVisivel;
+      const total = grupo.querySelectorAll('.termo-card:not([hidden])').length;
+      grupo.hidden = total === 0;
+      grupo.querySelector('.letra-contagem').textContent = total === 1 ? '1 termo' : `${total} termos`;
     });
 
     if (empty) empty.classList.toggle('show', visiveis === 0);
     if (countEl) countEl.textContent = String(visiveis);
+    if (countLabel) {
+      countLabel.textContent = state.q || state.material || state.inicial
+        ? (visiveis === 1 ? 'termo encontrado' : 'termos encontrados')
+        : 'termos no glossário';
+    }
   }
 
   if (searchField) {
@@ -50,10 +71,9 @@ if (termGrid) {
 
   chips.forEach((chip) => {
     chip.addEventListener('click', () => {
-      chips.forEach((c) => c.classList.remove('active'));
-      chip.classList.add('active');
-      const value = chip.dataset.termCategory;
-      state.categoria = value === 'todas' ? '' : value;
+      setActive(chips, chip);
+      const value = chip.dataset.termMaterialFilter;
+      state.material = value === 'todos' ? '' : value;
       apply();
     });
   });
@@ -61,8 +81,7 @@ if (termGrid) {
   alphas.forEach((btn) => {
     btn.addEventListener('click', () => {
       if (btn.disabled) return;
-      alphas.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
+      setActive(alphas, btn);
       const value = btn.dataset.alpha;
       state.inicial = value === 'todas' ? '' : value;
       apply();
@@ -70,22 +89,30 @@ if (termGrid) {
       // Ao escolher uma letra, leva a leitura até a faixa correspondente
       if (state.inicial) {
         const alvo = document.querySelector('#letra-' + state.inicial);
-        if (alvo && !alvo.hidden) alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (alvo && !alvo.hidden) alvo.scrollIntoView({ block: 'start' });
       }
     });
   });
 
-  if (clearBtn) {
-    clearBtn.addEventListener('click', () => {
-      state.q = '';
-      state.categoria = '';
-      state.inicial = '';
-      if (searchField) searchField.value = '';
-      chips.forEach((c) => c.classList.toggle('active', c.dataset.termCategory === 'todas'));
-      alphas.forEach((b) => b.classList.toggle('active', b.dataset.alpha === 'todas'));
-      apply();
-    });
+  function reset() {
+    state.q = '';
+    state.material = '';
+    state.inicial = '';
+    if (searchField) searchField.value = '';
+    setActive(chips, chips.find(chip => chip.dataset.termMaterialFilter === 'todos'));
+    setActive(alphas, alphas.find(button => button.dataset.alpha === 'todas'));
+    apply();
   }
+
+  clearBtn?.addEventListener('click', reset);
+  window.addEventListener('hashchange', () => {
+    const target = document.getElementById(location.hash.slice(1));
+    const card = target?.closest('.termo-card');
+    if (card?.hidden) {
+      reset();
+      target.scrollIntoView();
+    }
+  });
 
   apply();
 }

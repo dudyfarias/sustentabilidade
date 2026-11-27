@@ -1,0 +1,1835 @@
+[
+  {
+    "termo": "Abastecimento de água potável",
+    "conceito": "Conjunto de atividades, infraestruturas e instalações que asseguram o abastecimento público de água potável, da captação até as ligações prediais e os instrumentos de medição. Integra os serviços de saneamento básico.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Acessibilidade",
+    "conceito": "Condição que permite a pessoas com deficiência ou mobilidade reduzida usar espaços, edificações, mobiliário, transportes, informação e serviços com segurança e autonomia. Nas obras e nos serviços de engenharia, a contratação deve observar os requisitos legais e técnicos de acessibilidade aplicáveis.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          76,
+          77
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Acordo setorial",
+    "conceito": "Instrumento firmado entre o poder público e fabricantes, importadores, distribuidores ou comerciantes para implementar a responsabilidade compartilhada pelo ciclo de vida dos produtos e estruturar a logística reversa. A regulamentação pode exigir obrigações equivalentes de agentes não signatários abrangidos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          85
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Agenda 2030",
+    "conceito": "Agenda mundial adotada em 2015 pelas Nações Unidas, com 17 Objetivos de Desenvolvimento Sustentável e 169 metas para 2030. Abrange as dimensões social, ambiental e econômica do desenvolvimento sustentável.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          7,
+          8
+        ]
+      },
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          26
+        ],
+        "ano": 2025,
+        "observacao": "meta 12.7"
+      }
+    ]
+  },
+  {
+    "termo": "Agenda Ambiental na Administração Pública (A3P)",
+    "conceito": "Programa apresentado pelo manual para incentivar órgãos públicos a incorporar práticas de sustentabilidade. Suas diretrizes são de adesão voluntária e abrangem recursos naturais, ambiente de trabalho, capacitação, compras, construções e resíduos.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Agricultura familiar",
+    "conceito": "Atividade rural desenvolvida por agricultores e empreendedores familiares enquadrados nos requisitos legais da agricultura familiar. O Programa de Aquisição de Alimentos inclui a compra institucional de alimentos desses produtores e de suas organizações.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          96,
+          98,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Agrotóxicos",
+    "conceito": "Produtos ou agentes físicos, químicos ou biológicos utilizados para proteger cultivos e outros ambientes da ação de organismos nocivos. Nas contratações que envolvem sua aplicação, o guia orienta verificar registro ou autorização expedida pelo órgão competente e responsabilidade técnica habilitada.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          80,
+          82
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Aquisições circulares",
+    "conceito": "Abordagem de compra que favorece produtos passíveis de reutilização, reciclagem ou compostagem. A cartilha a relaciona à economia circular e à ampliação dos benefícios ambientais produzidos pelas decisões de contratação pública.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Autorização de Funcionamento (AFE)",
+    "conceito": "Autorização emitida pela Anvisa para o exercício de atividades com produtos sujeitos à vigilância sanitária nos casos previstos na regulamentação. O guia orienta verificar o enquadramento da atividade e, quando exigível, a apresentação da AFE vigente na habilitação jurídica.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          107,
+          112
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Barreiras à participação",
+    "conceito": "Obstáculos que, em interação com impedimentos físicos, mentais, intelectuais ou sensoriais de longo prazo, dificultam a participação social em igualdade de condições. Sua remoção orienta as medidas de acessibilidade nas contratações públicas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Cadastro Nacional da Agricultura Familiar (CAF)",
+    "conceito": "Cadastro instituído no âmbito da agricultura familiar para identificar agricultores familiares e suas organizações. O guia o indica entre os instrumentos de identificação dos beneficiários da Lei nº 11.326/2006 nas aquisições de alimentos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          96,
+          98
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Cadastro Nacional de Operadores de Resíduos Perigosos (CNORP)",
+    "conceito": "Cadastro para geradores e operadores abrangidos pelas regras sobre resíduos perigosos. Integra o CTF/APP. O guia descreve a inscrição integrada, a indicação de responsável técnico e a prestação periódica de informações sobre o gerenciamento desses resíduos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          227,
+          228
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Cadastro Técnico Federal de Atividades Potencialmente Poluidoras (CTF/APP)",
+    "conceito": "Cadastro do Ibama para pessoas e empresas que exercem atividades potencialmente poluidoras ou utilizadoras de recursos ambientais. Na aquisição de produtos cuja fabricação exige inscrição, verifica-se a regularidade de quem exerce a atividade, normalmente o fabricante.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          115,
+          116,
+          117
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Cadastro Técnico Federal de Instrumentos de Defesa Ambiental (CTF/AIDA)",
+    "conceito": "Cadastro do Ibama para pessoas e empresas que exercem atividades enquadradas como instrumentos de defesa ambiental. Em serviços abrangidos, a regularidade cadastral pode integrar a habilitação e alcançar o responsável técnico, de acordo com a atividade e seu enquadramento.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          123,
+          124,
+          125,
+          175
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Captação de água da chuva",
+    "conceito": "Coleta de água pluvial para aproveitamento após tratamento apropriado ao uso pretendido. O manual recomenda estudar sua viabilidade técnica e econômica como alternativa para produzir água não potável e reduzir a demanda de abastecimento.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificação compulsória (INMETRO)",
+    "conceito": "Certificação de conformidade exigida para produtos sujeitos a regulamento compulsório do Inmetro. O guia orienta consultar a lista e a regulamentação aplicável ao produto para traduzir essa obrigação na especificação técnica da compra.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          29,
+          90,
+          92
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificação digital",
+    "conceito": "Mecanismo utilizado para apoiar a autenticidade e a segurança de documentos eletrônicos. O manual a relaciona à apresentação e tramitação digital das prestações de contas e à utilização de assinaturas e certificados emitidos por entidades credenciadas.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificação FSC",
+    "conceito": "Certificação relacionada ao manejo florestal sustentável. Conforme a cartilha, considera cumprimento da legislação, direitos dos trabalhadores, relacionamento com comunidades, regeneração das árvores e preservação da biodiversidade na atividade florestal.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificação voluntária",
+    "conceito": "Certificação que pode ser obtida voluntariamente. Quando os requisitos técnicos são pertinentes ao objeto, o guia orienta admitir meios equivalentes de comprovação, sem tornar uma certificação voluntária específica condição de habilitação ou aceitação.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          30,
+          107
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificado de Crédito de Massa Futura",
+    "conceito": "Instrumento instituído pelo Decreto nº 11.413/2023 no âmbito dos sistemas de logística reversa. O guia o apresenta juntamente com outros certificados de reciclagem, como parte dos mecanismos destinados à implementação dessas obrigações.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          164
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificado de Crédito de Reciclagem de Logística Reversa",
+    "conceito": "Instrumento instituído pelo Decreto nº 11.413/2023, ao lado do Certificado de Estruturação e Reciclagem de Embalagens em Geral e do Certificado de Crédito de Massa Futura, para comprovar o cumprimento das obrigações de logística reversa previstas no art. 33 da Lei nº 12.305/2010.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          164
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificado de Estruturação e Reciclagem de Embalagens em Geral (CERE)",
+    "conceito": "Instrumento previsto no Decreto nº 11.413/2023 para participantes sujeitos à logística reversa que invistam em projetos estruturantes de recuperação de materiais recicláveis. O guia o associa à comprovação das ações executadas nesse sistema.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          164
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Certificado de Regularidade (IBAMA)",
+    "conceito": "Documento emitido pelo Ibama para comprovar a regularidade do registro no Cadastro Técnico Federal. Identifica as atividades declaradas e possui prazo de validade, a ser conferido quando a comprovação for exigida.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          116,
+          117,
+          125
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Chamamento público",
+    "conceito": "Procedimento público para selecionar interessados de forma isonômica nas hipóteses previstas. O guia o descreve na seleção de organizações da sociedade civil e também como etapa prévia à compra institucional de alimentos da agricultura familiar pelo PAA.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          53,
+          104
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Ciclo de vida do objeto",
+    "conceito": "Conjunto das etapas associadas ao objeto, desde a obtenção de insumos ou aquisição até o uso, a manutenção e a destinação final. A Lei nº 14.133/2021 considera o ciclo de vida na busca do resultado mais vantajoso.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          35,
+          37,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Cláusulas antidiscriminatórias",
+    "conceito": "Previsões contratuais que registram o compromisso de tratar trabalhadores com respeito, igualdade e dignidade, prevenindo discriminação. O guia recomenda sua inclusão para reforçar ambientes de trabalho seguros, acolhedores e compatíveis com os direitos humanos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Coleta seletiva",
+    "conceito": "Organização da coleta de resíduos com separação dos materiais e condições adequadas de acondicionamento. O manual recomenda infraestrutura, identificação visual e acompanhamento das quantidades para apoiar a reciclagem e a destinação ambientalmente adequada.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Coleta Seletiva Cidadã",
+    "conceito": "Programa pelo qual os órgãos públicos federais separam seus resíduos recicláveis e os destinam, prioritariamente, a associações e cooperativas de catadores habilitadas no SINIR, por meio de termo de compromisso. Depende da participação dos servidores na separação dos resíduos (Decreto 10.936/2022; Portaria GM/MMA 1.018/2024).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          128,
+          129,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Comissão Interministerial de Contratações Públicas para o Desenvolvimento Sustentável (CICS)",
+    "conceito": "Comissão interministerial instituída pelo Decreto nº 11.890/2024 para orientar o uso das contratações públicas na promoção do desenvolvimento sustentável. Atua na definição e no acompanhamento das margens de preferência e de outros instrumentos de fomento.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          37,
+          42,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Compostagem",
+    "conceito": "Processo de tratamento de resíduos orgânicos que busca proteger o meio ambiente e restabelecer o ciclo natural da matéria orgânica e seu papel de fertilizar os solos (Resolução CONAMA nº 481/2017, art. 1º). A compostagem institucional é boa prática de gestão pública: evita que os resíduos orgânicos dos órgãos tenham os aterros sanitários como disposição final.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          216
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Composto orgânico",
+    "conceito": "Material húmico estável produzido pela decomposição biológica de resíduos orgânicos na compostagem. Conforme suas características e os requisitos aplicáveis, pode ser utilizado como fertilizante orgânico, condicionador de solo ou outro produto de uso agrícola.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          216
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Comprovante de inscrição no CTF",
+    "conceito": "Certidão emitida pelo sistema do Cadastro Técnico Federal para demonstrar a inscrição cadastral da pessoa. Difere do Certificado de Regularidade, que trata da conformidade com obrigações cadastrais e de prestação de informações ambientais.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          116
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Condução defensiva e consciente",
+    "conceito": "Forma de dirigir voltada à prevenção de acidentes e ao uso eficiente dos recursos de transporte. A capacitação sugerida pelo manual busca reduzir consumo de combustível e emissões e aumentar a durabilidade dos componentes veiculares.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          22
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Conduta inidônea",
+    "conceito": "Comportamento que pode resultar em declaração de inidoneidade para licitar ou contratar. O guia aborda, com base em parecer da AGU, situações em que infrações administrativas ambientais especialmente graves podem ser enquadradas nessa conduta.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          67,
+          68,
+          69
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Conforto térmico",
+    "conceito": "Condição ambiental buscada nos espaços mediante soluções de arquitetura e engenharia. O manual recomenda aproveitar ventilação, insolação e materiais isolantes para reduzir a dependência de condicionamento artificial do ar.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Consumo consciente",
+    "conceito": "Uso de materiais e serviços com atenção à preservação dos recursos e à redução de desperdícios. No manual, integra a mudança das rotinas administrativas e a conscientização dos gestores e demais participantes da instituição.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Contratação pública sustentável",
+    "conceito": "Contratação que incorpora aspectos ambientais, sociais e econômicos às decisões sobre bens, serviços e obras. Os critérios são definidos no planejamento e orientam a seleção da proposta e a execução contratual ao longo do ciclo de vida do objeto.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          27,
+          28,
+          37,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Contratação social",
+    "conceito": "Abordagem que incorpora objetivos sociais às decisões de contratação pública. A cartilha a apresenta como complemento dos esforços ambientais e destaca os direitos trabalhistas como parte dos temas considerados por essa prática.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Contratações compartilhadas",
+    "conceito": "Aquisição conjunta de bens e serviços por órgãos, entidades ou unidades de uma mesma organização. Busca ganhos de escala, padronização e compartilhamento de experiências, com consideração das dimensões ambiental, social, cultural e econômica.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Controle social",
+    "conceito": "Participação dos cidadãos no acompanhamento da gestão e da aplicação dos recursos públicos. O manual propõe ampliar o acesso às informações, apoiar o envio de relatos e aproximar a sociedade dos órgãos de fiscalização.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Critérios de sustentabilidade",
+    "conceito": "Requisitos ambientais, sociais ou econômicos aplicáveis ao objeto, identificados no planejamento e descritos na especificação técnica e nos documentos da contratação. Devem ser objetivos, pertinentes e compatíveis com a legislação e a competitividade.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          28,
+          29,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Custo total de propriedade (TCO)",
+    "conceito": "Abordagem que considera despesas associadas à posse e ao uso do objeto além do preço inicial. A cartilha inclui custos de manutenção e descarte na avaliação das vantagens da contratação para a Administração.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          82
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Dedicação exclusiva de mão de obra",
+    "conceito": "Regime de execução de serviços com trabalhadores alocados à disposição da contratante nas condições previstas no contrato. É um dos pressupostos da reserva de vagas para mulheres em situação de violência doméstica prevista para certas contratações federais.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          169,
+          170
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Desempenho socioambiental",
+    "conceito": "Resultado de práticas que consideram simultaneamente aspectos sociais e ambientais. O manual propõe incorporá-lo às especificações e às cláusulas contratuais, respeitando a legislação e preservando a participação competitiva dos fornecedores.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Desenho universal",
+    "conceito": "Concepção de produtos, ambientes e serviços para serem usados por todas as pessoas, sem necessidade de adaptação, atendendo à maior variedade possível de características físicas e sensoriais da população (Lei 13.146/2015). Deve orientar os projetos de obras e serviços de engenharia.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          76,
+          77
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Desenvolvimento nacional sustentável",
+    "conceito": "Princípio e objetivo das licitações brasileiras (Lei 14.133/2021, arts. 5º e 11, IV). Não se limita à proteção ambiental: abrange também as dimensões social, econômica e cultural, e incide em todo o ciclo da contratação.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          10,
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Dispensa de licitação",
+    "conceito": "Contratação direta autorizada em hipóteses previstas em lei, com processo administrativo e justificativa próprios. Na compra institucional do PAA, o guia descreve a dispensa de licitação precedida de chamamento público e condicionada ao atendimento dos requisitos legais.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          99,
+          102,
+          104
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Diversidade e inclusão",
+    "conceito": "Diversidade é a inserção de pessoas de grupos historicamente ausentes ou discriminados em espaços sociais e de trabalho; inclusão é assegurar que essas pessoas sejam acolhidas e tenham pleno acesso e senso de pertencimento nesses espaços. Nas contratações sustentáveis, concretizam objetivos fundamentais da Constituição (art. 3º) e da Agenda 2030, por meio de medidas como reservas de vagas e critérios de desempate.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          13,
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Documento de Origem Florestal (DOF)",
+    "conceito": "Licença obrigatória que acompanha o transporte e o armazenamento de produtos florestais de origem nativa, como madeira, registrando sua procedência legal da origem ao destino. É controlado por sistema eletrônico do IBAMA (Lei 12.651/2012; Decreto 5.975/2006).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          202,
+          203,
+          204
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Drenagem e manejo das águas pluviais urbanas",
+    "conceito": "Atividades e estruturas para conduzir, reter ou amortecer águas de chuva nas cidades, incluindo tratamento e disposição adequados. Também compreendem limpeza e fiscalização preventiva das redes, como componentes do saneamento básico.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Economia circular",
+    "conceito": "Modelo que busca manter materiais em uso e reduzir o descarte por meio de práticas como reutilização, reciclagem e compostagem. A cartilha relaciona essas práticas à escolha de bens e materiais nas contratações sustentáveis.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          18,
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Economicidade",
+    "conceito": "Avaliação da vantagem da contratação considerando resultados e benefícios, sem restringi-la ao menor preço inicial. A cartilha relaciona o princípio à escolha de soluções que também tragam vantagens ambientais, econômicas e sociais.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Educação ambiental na coleta seletiva",
+    "conceito": "Ações de orientação de servidores e colaboradores para promover a separação correta dos resíduos. O guia as incorpora ao plano de gestão necessário ao funcionamento da Coleta Seletiva Cidadã nos órgãos públicos federais.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          128
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Eficiência energética",
+    "conceito": "Capacidade de fornecer o desempenho desejado com menor consumo de energia. A etiquetagem indica índices de eficiência e consumo dos produtos abrangidos, apoiando a comparação e a definição dos requisitos técnicos aplicáveis à aquisição.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          86,
+          87,
+          88
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Entidade gestora de logística reversa",
+    "conceito": "Pessoa jurídica responsável por estruturar, implementar e operacionalizar um sistema coletivo de logística reversa de produtos e embalagens. O guia a relaciona à organização dos participantes e aos projetos de recuperação de materiais recicláveis.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          164
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Equidade de gênero no trabalho",
+    "conceito": "Ações para ampliar a participação, a ascensão profissional e a igualdade de oportunidades e remuneração entre mulheres e homens. Abrangem também prevenção do assédio e medidas de saúde e segurança que considerem diferenças entre gêneros.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          170
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Equipamento de Proteção Individual (EPI)",
+    "conceito": "Equipamento de uso individual destinado à proteção do trabalhador contra riscos da atividade. O guia orienta verificar a regulamentação do Ministério do Trabalho e, quando aplicável, do Inmetro, além das obrigações de fornecimento na execução dos serviços.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          29,
+          82
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Esgotamento sanitário",
+    "conceito": "Serviço que abrange coleta, transporte, tratamento e destinação adequada dos esgotos sanitários, desde as ligações prediais. Pode envolver produção de água de reúso ou lançamento ambientalmente adequado, dentro dos requisitos aplicáveis ao saneamento.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Estudo Técnico Preliminar (ETP)",
+    "conceito": "Documento da primeira etapa do planejamento da contratação: caracteriza o interesse público, identifica o problema e a melhor solução, e fundamenta o termo de referência, o anteprojeto ou o projeto básico (Lei 14.133/2021, art. 6º, XX). Deve descrever os possíveis impactos ambientais e suas medidas mitigadoras, incluindo requisitos de baixo consumo de energia e logística reversa, quando aplicável (art. 18, § 1º, XII).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Etiqueta Nacional de Conservação de Energia (ENCE)",
+    "conceito": "Etiqueta do Inmetro que informa o consumo e a classe de eficiência energética de máquinas e aparelhos abrangidos. Na aquisição ou locação federal, o guia descreve a preferência pela classe A e a alternativa prevista quando faltam fornecedores suficientes.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          87,
+          88
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Ficha Técnica de Enquadramento (FTE)",
+    "conceito": "Instrumento do Ibama que orienta a identificação e a classificação das atividades sujeitas ao CTF/APP. Deve ser consultado para verificar se a inscrição é obrigatória antes de exigir o cadastro do fornecedor.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          116
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Finalidade macroeconômica das contratações",
+    "conceito": "Uso das contratações para estimular políticas públicas além da necessidade imediata do órgão. A cartilha destaca emprego, indústria nacional, meio ambiente, participação de grupos específicos e desenvolvimento de mercados em determinadas regiões.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Finalidade microeconômica das contratações",
+    "conceito": "Objetivo de atender às necessidades do Estado com a maior eficiência possível. Na cartilha, envolve selecionar a prestação mais adequada com o menor custo, dentro da avaliação da proposta vantajosa para a Administração.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Gestão de frota veicular",
+    "conceito": "Organização e acompanhamento dos veículos próprios ou locados usados no serviço público. Abrange custos de manutenção e operação, renovação, registro das viagens e utilização dos condutores para atender à demanda com menor despesa.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Habilitação",
+    "conceito": "Fase da licitação em que se verifica se o licitante reúne os requisitos necessários à execução do objeto. A habilitação abrange dimensões jurídica, técnica, fiscal, social, trabalhista e econômico-financeira. Autorizações e registros ambientais dependem do enquadramento legal.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          32,
+          33,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "ISO 14001",
+    "conceito": "Referência internacional para sistemas de gestão ambiental das organizações. A cartilha associa sua certificação à definição de políticas, identificação de impactos, responsabilidades, metas mensuráveis, monitoramento, melhoria contínua e realização de auditorias internas e externas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "ISO 20400:2017",
+    "conceito": "Norma de diretrizes para integrar sustentabilidade aos processos de aquisição e aos objetivos organizacionais. A cartilha a apresenta como referência de mercado que aborda responsabilidade, transparência e respeito aos direitos humanos nas compras.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Letramento antidiscriminatório",
+    "conceito": "Ações de formação de trabalhadores para prestar atendimento respeitoso, inclusivo e livre de discriminação. Nas contratações de serviços, o guia associa essa preparação à qualidade do atendimento e à responsabilidade da empresa e da Administração.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Licenciamento ambiental",
+    "conceito": "Procedimento do órgão ambiental competente para avaliar a localização, instalação, ampliação ou operação de empreendimentos que utilizem recursos ambientais ou possam causar degradação. Nas obras, o licenciamento pode definir medidas de mitigação e compensação dos impactos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          43,
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Limpeza urbana e manejo de resíduos sólidos",
+    "conceito": "Serviços e instalações para coleta, varrição, conservação urbana, transporte, transbordo, tratamento e destinação dos resíduos domiciliares e de limpeza urbana. Constituem um dos componentes do saneamento básico descritos no guia.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Lixo tecnológico",
+    "conceito": "Resíduos de equipamentos eletroeletrônicos, como computadores e aparelhos eletrônicos descartados. Sujeitam-se à logística reversa (Lei nº 12.305/2010 e Decreto nº 10.936/2022) e à Política Nacional de Desfazimento e Recondicionamento de Equipamentos Eletroeletrônicos, que inclui o Programa Computadores para Inclusão (Lei nº 14.479/2022).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          163,
+          164
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Locação compartilhada",
+    "conceito": "Modelo de locação de infraestrutura em que diferentes usuários compartilham espaços e serviços. No manual, é alternativa a estudar para ajustar a área às necessidades e distribuir custos de mobiliário, comunicação, água, energia e segurança.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Logística reversa",
+    "conceito": "Instrumento que viabiliza o retorno de produtos e resíduos ao setor empresarial para reaproveitamento ou destinação ambientalmente adequada. Ao definir exigências para a contratada, o órgão deve verificar o instrumento normativo e o sistema aplicáveis ao produto ou à embalagem.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          27,
+          28,
+          85,
+          164
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Manutenção preventiva",
+    "conceito": "Conjunto de intervenções planejadas para evitar problemas operacionais e perdas de recursos. No uso de energia, o manual recomenda diagnosticar falhas das instalações elétricas e organizar a manutenção para minimizar desperdícios.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Margem de preferência",
+    "conceito": "Vantagem no julgamento de preços para bens ou serviços que cumpram os requisitos aplicáveis. No regime federal descrito pelo guia, a margem normal e a adicional por desenvolvimento e inovação tecnológica no país podem ser cumulativas, até o limite total de 20%.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          37,
+          38,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Mercúrio metálico",
+    "conceito": "Forma metálica do mercúrio, substância de risco à saúde e ao meio ambiente. O guia descreve a habilitação perante o Ibama e os controles documentais das operações abrangidas pela Instrução Normativa Ibama nº 26/2024.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          166,
+          167
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Microgeração e minigeração distribuída",
+    "conceito": "Geração de energia elétrica pelo próprio consumidor a partir de fontes renováveis, como painéis solares fotovoltaicos, com compensação da energia injetada na rede pelo Sistema de Compensação de Energia Elétrica — SCEE (Lei nº 14.300/2022). A implantação de energia fotovoltaica em prédios públicos é indicada pelo Guia AGU como boa prática de gestão pública sustentável.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          149,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Modelo coletivo de logística reversa",
+    "conceito": "Forma de estruturar a logística reversa de embalagens plásticas por meio de entidade gestora, reunindo empresas aderentes e entidades representativas dos setores envolvidos. Contrasta com a implementação individual diretamente pela empresa responsável.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Modelo individual de logística reversa",
+    "conceito": "Forma de organizar o retorno de embalagens plásticas diretamente pela empresa que não aderiu a um modelo coletivo. O guia a apresenta entre as possibilidades de operacionalização do sistema instituído para esse tipo de embalagem.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Modelo social de deficiência",
+    "conceito": "Perspectiva segundo a qual a deficiência deve ser compreendida pela interação entre impedimentos da pessoa e barreiras do ambiente. Orienta a atuação pública para eliminar obstáculos à participação e ao acesso em igualdade.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Objetivos de Desenvolvimento Sustentável (ODS)",
+    "conceito": "Conjunto de 17 objetivos da Agenda 2030 que orienta políticas e ações para o desenvolvimento sustentável. O Manual do TCESP apresenta os ODS como referência para alterar padrões institucionais de consumo e gestão.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Óleo lubrificante usado ou contaminado (OLUC)",
+    "conceito": "Óleo que perdeu as características para o uso original ou se contaminou. Deve ser recolhido e armazenado adequadamente e encaminhado ao rerrefino ou a outra utilização licenciada pelo órgão ambiental, conforme as condições aplicáveis.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          178,
+          179
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Outsourcing de impressão",
+    "conceito": "Contratação de serviço de impressão em substituição à gestão direta de parte da infraestrutura. No exemplo do manual, a empresa contratada também recolhe os toners usados, integrando essa obrigação à logística reversa do serviço.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC)",
+    "conceito": "Instrumento que organiza o gerenciamento dos resíduos da construção civil. Identifica as classes dos resíduos e define acondicionamento, transporte e destinação de acordo com as normas aplicáveis. O guia recomenda cláusulas de cumprimento e fiscalização.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          172,
+          173,
+          174
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS)",
+    "conceito": "Plano obrigatório dos geradores de resíduos de serviços de saúde, que define como segregar, acondicionar, tratar e destinar esses resíduos com segurança sanitária e ambiental (RDC ANVISA 222/2018; Resolução CONAMA 358/2005). Empresas contratadas devem obedecer ao PGRSS do órgão.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          218,
+          219,
+          220
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Plano de Gerenciamento de Resíduos Sólidos (PGRS)",
+    "conceito": "Instrumento que organiza etapas do gerenciamento dos resíduos e o controle da disposição dos rejeitos, quando exigível ao gerador. Sua elaboração, implementação, operação e monitoramento devem contar com responsável técnico habilitado, conforme o enquadramento aplicável.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          224
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Plano de Logística Sustentável (PLS)",
+    "conceito": "Instrumento de governança que orienta a sustentabilidade e a racionalização no órgão. No âmbito federal tratado pelo guia, é obrigatório para os órgãos abrangidos e serve de referência ao Plano de Contratações Anual e aos estudos técnicos preliminares.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Política Nacional de Resíduos Sólidos (PNRS)",
+    "conceito": "Lei que organiza a gestão de resíduos no Brasil sob a responsabilidade compartilhada entre poder público, empresas e cidadãos (Lei 12.305/2010). Fixa a ordem de prioridade: não geração, redução, reutilização, reciclagem, tratamento e, por último, disposição final ambientalmente adequada dos rejeitos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          222,
+          223,
+          224
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Processo Produtivo Básico (PPB)",
+    "conceito": "Conjunto mínimo de operações fabris que caracteriza a industrialização de um produto. No regime descrito pelo guia, pode ser usado, conforme a regulamentação, para enquadrar um produto manufaturado como nacional para as margens de preferência.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          37,
+          38,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Produto florestal bruto",
+    "conceito": "Matéria-prima proveniente da exploração florestal que permanece em estado bruto ou natural. Entre os exemplos apresentados pelo guia estão madeira em tora, postes não imunizados, estacas e lenha, conforme a classificação ambiental correspondente.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          201
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Produto florestal processado",
+    "conceito": "Produto de origem florestal que passou por processamento e adquiriu formas como madeira serrada, pisos, portas, lâminas ou peças de acabamento. Sua classificação é relevante para verificar os controles e documentos aplicáveis à aquisição.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          201
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Produtos preservados de madeira",
+    "conceito": "Madeiras tratadas com produtos preservativos para aumentar sua durabilidade. As empresas que industrializam ou comercializam preservativos de madeira devem ter registro no IBAMA (Portaria Interministerial nº 292/1989), e as concessionárias de serviços públicos são obrigadas a empregar madeiras preservadas (Lei nº 4.797/1965).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          212,
+          213,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Programa Brasileiro de Certificação Florestal (CERFLOR)",
+    "conceito": "Certificação voltada ao manejo florestal, associada ao uso equilibrado dos recursos naturais. A cartilha destaca técnicas de manejo sustentável, cumprimento da legislação ambiental, preservação de espécies e recursos hídricos e monitoramento dos impactos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Programa Brasileiro de Etiquetagem (PBE)",
+    "conceito": "Programa de etiquetagem usado para informar e comparar o desempenho energético de produtos regulamentados. Nas compras de máquinas e aparelhos abrangidos, as informações de classe e consumo apoiam a definição e a verificação das exigências.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          70
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Programa Brasileiro de Etiquetagem Veicular (PBE Veicular)",
+    "conceito": "Programa de etiquetagem de eficiência energética dos veículos leves. O guia relaciona o PBE Veicular ao uso da ENCE e à comparação das classes de eficiência na especificação dos veículos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          257,
+          260
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Programa de Aquisição de Alimentos (PAA)",
+    "conceito": "Programa que, na modalidade Compra Institucional, permite comprar alimentos da agricultura familiar mediante dispensa de licitação precedida de chamamento público, observados os requisitos legais. O guia explica a reserva federal de recursos por exercício financeiro e as hipóteses de exceção.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          101,
+          102,
+          103,
+          104
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Programa de Controle da Poluição do Ar por Veículos Automotores (PROCONVE)",
+    "conceito": "Programa do CONAMA que fixa limites máximos de emissão de poluentes para veículos novos. Nas aquisições e locações de veículos, deve-se exigir o atendimento às fases vigentes do programa.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          255,
+          257
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Programa de integridade",
+    "conceito": "Conjunto de mecanismos internos de uma empresa para prevenir e combater fraudes e corrupção, com auditoria e incentivo à denúncia. Na Lei 14.133/2021, é obrigatório nas contratações de grande vulto, serve de critério de desempate, atenua sanções e é condição de reabilitação de empresas punidas (arts. 25, § 4º; 60, IV; 156; 163).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          18,
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Racionalização do consumo de papel",
+    "conceito": "Organização do fornecimento e da utilização de papel para diminuir gastos e desperdícios. Entre as medidas sugeridas estão impressão frente e verso, reaproveitamento, concentração das impressoras e ampliação dos processos eletrônicos.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Racismo institucional",
+    "conceito": "Produção ou reprodução de desigualdades raciais pelas instituições, mesmo sem intenção explícita de discriminar. O guia relaciona seu enfrentamento ao tratamento digno de trabalhadores e usuários dos serviços contratados pela Administração.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Reciclagem de substâncias que destroem a camada de ozônio",
+    "conceito": "Tratamento das substâncias controladas recolhidas de equipamentos, realizado em local adequado ou unidade de reciclagem. O guia prevê procedimentos específicos de acondicionamento e destinação, evitando sua liberação na atmosfera durante a manutenção.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          223
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Recipientes reutilizáveis",
+    "conceito": "Utensílios destinados a sucessivos usos no consumo de bebidas e alimentos. Sua adoção, acompanhada de condições de higiene, é apresentada como alternativa à utilização recorrente de copos e outros recipientes descartáveis.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Recolhimento de substâncias que destroem a camada de ozônio",
+    "conceito": "Coleta apropriada de substâncias controladas retiradas de equipamentos ou sistemas, com armazenamento em recipientes adequados. Substitui a liberação na atmosfera e permite encaminhar o material à reciclagem, regeneração ou destinação autorizada.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          223
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Recuperação de bens obsoletos ou ociosos",
+    "conceito": "Ações para devolver utilidade a bens sem uso ou considerados ultrapassados, prolongando sua vida útil. O manual contempla recuperação, remanejamento e doação de móveis, computadores, impressoras e outros bens que mantenham condições de aproveitamento.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Rejeito",
+    "conceito": "Resíduo sólido que já esgotou todas as possibilidades viáveis de tratamento e recuperação. Para ele, só resta a disposição final ambientalmente adequada, como o aterro sanitário licenciado (Lei 12.305/2010).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          222,
+          224
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Remuneração variável",
+    "conceito": "Forma de pagamento vinculada ao desempenho do contratado, com metas previamente definidas no edital e no contrato. A cartilha menciona padrões de qualidade, sustentabilidade socioambiental e prazos de entrega como parâmetros dessa avaliação.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Requisitos de Avaliação da Conformidade (RAC)",
+    "conceito": "Regras específicas elaboradas pelo Inmetro para avaliar produtos de determinada categoria. No caso dos equipamentos consumidores de energia, estabelecem parâmetros de desempenho, consumo e classes da etiqueta que devem orientar a especificação e a comprovação.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          69
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Reserva de vagas para mulheres vítimas de violência doméstica",
+    "conceito": "Reserva de pelo menos 8% das vagas em contratos federais abrangidos de serviços contínuos com dedicação exclusiva de mão de obra e 25 ou mais colaboradores. O guia descreve as condições de aplicação, as beneficiárias e a manutenção da reserva durante a execução.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          169,
+          170
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos da construção civil",
+    "conceito": "Materiais descartados em construções, reformas, reparos e demolições, incluindo os resultantes da preparação e escavação de terrenos para obras. Sua origem determina a necessidade de observar as regras específicas de gerenciamento dessa categoria.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          222
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos da construção civil - Classe A",
+    "conceito": "Resíduos da construção que podem ser reutilizados ou reciclados como agregados. Incluem materiais como concreto, argamassa, componentes cerâmicos e solos de terraplenagem, conforme as condições e a classificação reproduzidas no guia.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          155
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos da construção civil - Classe B",
+    "conceito": "Resíduos da construção recicláveis para outras destinações, como papel, plástico, metais, vidro, madeira e gesso. A classificação também contempla embalagens vazias de tintas imobiliárias, nos termos da regulamentação citada pelo guia.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          155
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos da construção civil - Classe C",
+    "conceito": "Resíduos da construção para os quais não se encontram desenvolvidas tecnologias ou aplicações economicamente viáveis de reciclagem ou recuperação. Essa classificação distingue sua gestão daquela dos materiais reutilizáveis ou recicláveis das classes anteriores.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          155
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos da construção civil - Classe D",
+    "conceito": "Resíduos perigosos da construção, como tintas, solventes e óleos, ou materiais contaminados e nocivos à saúde. O guia inclui exemplos provenientes de instalações industriais, clínicas radiológicas e materiais que contenham amianto.",
+    "ano": 2024,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
+        "paginas": [
+          155
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos de serviços de saúde",
+    "conceito": "Resíduos decorrentes das atividades de serviços de saúde, sujeitos a gerenciamento e destinação específicos. O guia distingue sua gestão da simples aquisição de medicamentos, insumos ou equipamentos médicos, que não constitui, por si, geração desses serviços.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos domiciliares",
+    "conceito": "Resíduos originados de atividades domésticas em residências urbanas. Na classificação apresentada pelo guia, integram os resíduos sólidos urbanos juntamente com os resíduos de limpeza urbana, permanecendo distintos de outras origens específicas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          222
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos industriais",
+    "conceito": "Resíduos gerados nos processos produtivos e nas instalações industriais. São uma categoria definida pela origem, distinta das categorias domiciliar, de saúde e de construção civil, que também aparecem na classificação reproduzida pelo guia.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          222
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos não perigosos",
+    "conceito": "Resíduos que não se enquadram na classificação de perigosos prevista na legislação e nas normas aplicáveis. Essa condição não dispensa o gerenciamento adequado nem afasta a exigência de plano de gerenciamento nas hipóteses previstas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          223
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos perigosos",
+    "conceito": "Resíduos cujas características, como inflamabilidade, corrosividade, toxicidade ou patogenicidade, podem provocar riscos relevantes à saúde pública ou ao ambiente. O enquadramento deve observar a legislação, os regulamentos e as normas técnicas aplicáveis.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          223
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resíduos sólidos",
+    "conceito": "Materiais, substâncias ou objetos descartados após atividades humanas, cuja destinação adequada é obrigatória (Lei 12.305/2010). É proibido lançá-los a céu aberto ou em corpos d'água, queimá-los sem licença ou dar-lhes qualquer destino vedado por lei.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          222,
+          224
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Resolução da Diretoria Colegiada (RDC)",
+    "conceito": "Tipo de ato normativo da Diretoria Colegiada da Anvisa. Nos exemplos do guia, as RDCs disciplinam boas práticas, regularização de produtos sujeitos à vigilância sanitária e procedimentos como o gerenciamento de resíduos de serviços de saúde.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          141,
+          218,
+          219
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Reúso de água",
+    "conceito": "Aproveitamento de água após tratamento compatível com sua finalidade. O manual sugere avaliar sistemas de captação e tratamento de águas servidas ou de esgoto para produzir água não potável e reduzir o consumo.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "RoHS (restrição de substâncias perigosas)",
+    "conceito": "Diretiva que limita concentrações de substâncias perigosas em equipamentos eletroeletrônicos. O guia admite a exigência do atendimento aos limites como característica do produto, com meios adequados de comprovação. A certificação associada não deve ser imposta como requisito de habilitação.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          30,
+          249
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Saneamento básico",
+    "conceito": "Conjunto de serviços públicos, infraestruturas e instalações operacionais de abastecimento de água potável, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos, e drenagem e manejo das águas pluviais urbanas (Lei nº 11.445/2007, art. 3º).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          231
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Saneantes domissanitários",
+    "conceito": "Substâncias ou preparações destinadas à higienização, desinfecção ou desinfestação domiciliar, em ambientes coletivos ou públicos e no tratamento da água, compreendendo inseticidas, raticidas, desinfetantes e detergentes (Lei nº 6.360/1976, art. 3º, VII). São usados, por exemplo, nos serviços de controle de vetores e pragas urbanas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          131,
+          132
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Selo Ruído",
+    "conceito": "Selo obrigatório em eletrodomésticos que geram ruído — como liquidificadores, secadores de cabelo e aspiradores de pó — indicando o nível de potência sonora do aparelho. Nas compras, deve-se preferir a classe de menor ruído, o Nível 1 (Resolução CONAMA 20/1994; INMETRO).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          91,
+          92
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Sensibilização socioambiental",
+    "conceito": "Mobilização de servidores e colaboradores para incorporar práticas sustentáveis ao trabalho cotidiano. O manual propõe campanhas, treinamentos, troca de experiências e divulgação dos resultados para fortalecer a adesão e a responsabilidade socioambiental.",
+    "ano": 2018,
+    "fontes": [
+      {
+        "material": "TCESP — Manual de Gestão Sustentável",
+        "paginas": [
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Sistema de Gestão Ambiental (SGA)",
+    "conceito": "Estrutura organizacional que reúne políticas e processos para administrar impactos ambientais. A cartilha relaciona sua implementação à definição de responsáveis, metas, acompanhamento do desempenho, melhoria contínua e programas de auditoria.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Sistema Nacional de Controle da Origem dos Produtos Florestais (Sinaflor)",
+    "conceito": "Sistema do Ibama que controla a origem dos produtos florestais. O guia o relaciona ao controle eletrônico da exploração e dos documentos que acompanham o transporte e o armazenamento de produtos de origem nativa.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          202,
+          203,
+          204
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos (SINIR)",
+    "conceito": "Sistema oficial que reúne as informações da gestão de resíduos no país. É nele que se consultam os sistemas de logística reversa já implantados e que as cooperativas de catadores se habilitam para receber os recicláveis da Coleta Seletiva Cidadã.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          27,
+          129,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Substâncias que Destroem a Camada de Ozônio (SDO)",
+    "conceito": "Substâncias listadas nos anexos A e B do Protocolo de Montreal, como CFCs e Halons. Os órgãos públicos federais estão proibidos de adquirir produtos ou equipamentos que as contenham, salvo usos essenciais; em manutenções, é proibido liberá-las na atmosfera (Decreto 2.783/1998; Resolução CONAMA 340/2003).",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          240,
+          241,
+          243
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "TCO Certified",
+    "conceito": "Certificação de sustentabilidade de produtos de tecnologia, como computadores, monitores, tablets e smartphones. A cartilha destaca critérios de eficiência energética, ergonomia, durabilidade e reciclabilidade, com verificação independente antes e depois da certificação.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "PGE-SP — Cartilha de Contratações Sustentáveis",
+        "paginas": [
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Termo de execução descentralizada (TED)",
+    "conceito": "Instrumento pelo qual órgãos e entidades da administração pública federal descentralizam créditos para executar ações de interesse recíproco ou da unidade descentralizadora. O guia orienta a consideração das práticas de sustentabilidade no planejamento e no instrumento.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Termo de Referência (TR)",
+    "conceito": "Documento que define o objeto da contratação e suas condições: especificações, obrigações, critérios de medição e pagamento (Lei 14.133/2021, art. 6º, XXIII). É nele que os critérios de sustentabilidade identificados no ETP são detalhados como exigências concretas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.",
+        "paginas": [
+          48,
+          49,
+          50
+        ]
+      }
+    ]
+  }
+]

@@ -89,16 +89,16 @@
     ],
     "terms": [
       {
-        "id": "projeto-basico",
-        "title": "Projeto Básico"
+        "id": "acessibilidade",
+        "title": "Acessibilidade"
       },
       {
-        "id": "especificacao-tecnica",
-        "title": "Especificação técnica"
+        "id": "desenho-universal",
+        "title": "Desenho universal"
       },
       {
-        "id": "recebimento-definitivo",
-        "title": "Recebimento definitivo"
+        "id": "barreiras-a-participacao",
+        "title": "Barreiras à participação"
       }
     ],
     "subcategory": "Edificações e espaços de atendimento",
@@ -215,11 +215,15 @@
     "terms": [
       {
         "id": "estudo-tecnico-preliminar",
-        "title": "Estudo Técnico Preliminar"
+        "title": "Estudo Técnico Preliminar (ETP)"
       },
       {
-        "id": "custo-do-ciclo-de-vida",
-        "title": "Custo do ciclo de vida"
+        "id": "microgeracao-e-minigeracao-distribuida",
+        "title": "Microgeração e minigeração distribuída"
+      },
+      {
+        "id": "custo-total-de-propriedade",
+        "title": "Custo total de propriedade (TCO)"
       },
       {
         "id": "eficiencia-energetica",
@@ -349,7 +353,7 @@
       },
       {
         "id": "politica-nacional-de-residuos-solidos",
-        "title": "Política Nacional de Resíduos Sólidos"
+        "title": "Política Nacional de Resíduos Sólidos (PNRS)"
       }
     ],
     "subcategory": "Devolução pós-consumo",
@@ -471,20 +475,20 @@
     ],
     "terms": [
       {
-        "id": "ciclo-de-vida",
-        "title": "Ciclo de vida"
+        "id": "ciclo-de-vida-do-objeto",
+        "title": "Ciclo de vida do objeto"
       },
       {
-        "id": "rotulagem-ambiental",
-        "title": "Rotulagem ambiental"
+        "id": "aquisicoes-circulares",
+        "title": "Aquisições circulares"
       },
       {
-        "id": "especificacao-tecnica",
-        "title": "Especificação técnica"
+        "id": "criterios-de-sustentabilidade",
+        "title": "Critérios de sustentabilidade"
       },
       {
-        "id": "vida-util",
-        "title": "Vida útil"
+        "id": "certificacao-voluntaria",
+        "title": "Certificação voluntária"
       }
     ],
     "subcategory": "Composição e desempenho dos materiais",
@@ -605,16 +609,16 @@
         "title": "Eficiência energética"
       },
       {
-        "id": "procel",
-        "title": "Procel"
+        "id": "etiqueta-nacional-de-conservacao-de-energia",
+        "title": "Etiqueta Nacional de Conservação de Energia (ENCE)"
       },
       {
-        "id": "custo-do-ciclo-de-vida",
-        "title": "Custo do ciclo de vida"
+        "id": "programa-brasileiro-de-etiquetagem",
+        "title": "Programa Brasileiro de Etiquetagem (PBE)"
       },
       {
-        "id": "vida-util",
-        "title": "Vida útil"
+        "id": "custo-total-de-propriedade",
+        "title": "Custo total de propriedade (TCO)"
       }
     ],
     "subcategory": "Equipamentos consumidores de energia",
@@ -736,20 +740,20 @@
     ],
     "terms": [
       {
-        "id": "gestao-de-residuos-solidos",
-        "title": "Gestão de resíduos sólidos"
+        "id": "plano-de-gerenciamento-de-residuos-solidos",
+        "title": "Plano de Gerenciamento de Resíduos Sólidos (PGRS)"
       },
       {
-        "id": "destinacao-final-ambientalmente-adequada",
-        "title": "Destinação final ambientalmente adequada"
+        "id": "politica-nacional-de-residuos-solidos",
+        "title": "Política Nacional de Resíduos Sólidos (PNRS)"
+      },
+      {
+        "id": "residuos-solidos",
+        "title": "Resíduos sólidos"
       },
       {
         "id": "rejeito",
         "title": "Rejeito"
-      },
-      {
-        "id": "fiscalizacao-contratual",
-        "title": "Fiscalização contratual"
       }
     ],
     "subcategory": "Gerenciamento e rastreabilidade",
