@@ -21,6 +21,8 @@ const materials = new Map([
     id: 'tcesp', label: 'TCESP', year: 2018, lastPage: 41, file: 'Manual-Sustentabilidade-TCESP.pdf'
   }]
 ]);
+const cadernos = JSON.parse(fs.readFileSync(path.join(root, 'data/glossario-cadernos.json'), 'utf8'));
+for (const { material, ...metadata } of cadernos) materials.set(material, metadata);
 const aliases = new Map([['ciclo-de-vida-do-objeto', ['ciclo-de-vida']]]);
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -33,17 +35,18 @@ const counts = new Map([...materials.values()].map(({ id }) => [id, 0]));
 const groups = new Map();
 const ids = new Set();
 
-function materialEntry(source, year) {
+function materialEntry(source, year, publication) {
   const material = materials.get(source.material);
-  if (!material || material.year !== year || !source.paginas?.length ||
-      !source.paginas.every(page => Number.isInteger(page) && page >= 1 && page <= material.lastPage)) {
+  const pages = source.paginas ?? [];
+  if (!material || material.year !== year || (!pages.length && !publication) ||
+      !pages.every(page => Number.isInteger(page) && page >= 1 && page <= material.lastPage)) {
     throw new Error(`Referência inválida: ${JSON.stringify(source)}`);
   }
   return material;
 }
 
 for (const material of materials.values()) {
-  if (!fs.existsSync(path.join(root, 'assets/documents', material.file))) {
+  if (material.file && !fs.existsSync(path.join(root, 'assets/documents', material.file))) {
     throw new Error(`PDF ausente: ${material.file}`);
   }
 }
@@ -60,7 +63,7 @@ for (const term of terms) {
   }
   const references = term.fontes.map(source => {
     const year = source.ano ?? term.ano;
-    return { ...source, year, document: materialEntry(source, year) };
+    return { ...source, year, document: materialEntry(source, year, term.tipo === 'publicacao') };
   });
   const sourceIds = [...new Set(references.map(({ document }) => document.id))];
   for (const sourceId of sourceIds) counts.set(sourceId, counts.get(sourceId) + 1);
@@ -78,15 +81,21 @@ function sectionBetween(name, content) {
 }
 
 function renderReference(source) {
-  const pages = source.paginas.map(page => {
-    const url = `assets/documents/${source.document.file}#page=${page}`;
-    const label = `${source.material}, página ${page} (PDF)`;
-    return `<a href="${url}" aria-label="${escape(label)}">${page}</a>`;
+  const flipbook = source.document.format === 'flipbook';
+  const pages = (source.paginas ?? []).map(page => {
+    const url = source.document.file
+      ? `assets/documents/${source.document.file}#page=${page}`
+      : `${source.document.url}${flipbook ? '#p=' : '#page='}${page}`;
+    const label = `${source.material}, página ${page} (${flipbook ? 'visualizador' : 'PDF'})`;
+    return `<a href="${escape(url)}" aria-label="${escape(label)}">${page}</a>`;
   }).join(', ');
+  const access = source.document.url
+    ? `\n            <div><dt>Publicação</dt><dd><a href="${escape(source.document.url)}">Acessar caderno oficial</a></dd></div>` : '';
+  const pageLabel = flipbook ? 'Página do visualizador' : (source.paginas?.length === 1 ? 'Página do PDF' : 'Páginas do PDF');
   return `<dl class="termo-fonte">
             <div><dt>Material</dt><dd>${escape(source.material)}</dd></div>
-            <div><dt>Ano</dt><dd>${source.year}</dd></div>
-            <div><dt>${source.paginas.length === 1 ? 'Página do PDF' : 'Páginas do PDF'}</dt><dd>${pages}${source.observacao ? ` (${escape(source.observacao)})` : ''}</dd></div>
+            ${source.year ? `<div><dt>Ano</dt><dd>${source.year}</dd></div>` : ''}
+            ${pages ? `<div><dt>${pageLabel}</dt><dd>${pages}${source.observacao ? ` (${escape(source.observacao)})` : ''}</dd></div>` : ''}${access}
           </dl>`;
 }
 
@@ -117,7 +126,7 @@ sectionBetween('materiais', filters.map(({ id, label }) => {
 }).join('\n'));
 
 sectionBetween('termos', [...alphabet].filter(letter => groups.has(letter)).map(letter => {
-  const entries = groups.get(letter);
+  const entries = groups.get(letter).sort((a, b) => a.termo.localeCompare(b.termo, 'pt-BR', { sensitivity: 'base', numeric: true }));
   return `      <section class="letra-grupo" id="letra-${letter}" aria-labelledby="titulo-letra-${letter}">
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-${letter}">${letter}</h2>
@@ -131,6 +140,7 @@ ${entries.map(renderTerm).join('\n')}
 }).join('\n\n'));
 
 html = html.replace(/\b\d+ termos de contratações públicas sustentáveis/g, `${terms.length} termos de contratações públicas sustentáveis`)
+  .replace(/\b\d+ termos e publicações sobre contratações públicas sustentáveis/g, `${terms.length} termos e publicações sobre contratações públicas sustentáveis`)
   .replace(/(<span id="term-count">)\d+/, (_, open) => open + terms.length);
 
 if (process.argv.includes('--check')) {
