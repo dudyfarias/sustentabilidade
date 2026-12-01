@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Teste seus conhecimentos sobre critérios sustentáveis, planejamento, fiscalização e ODS em situações de contratações públicas.">
+  <title>Quiz de Contratações Sustentáveis — Plataforma Estadual de Sustentabilidade</title>
+  <link rel="canonical" href="https://sustentabilidade-neon.vercel.app/quiz">
+  <meta name="theme-color" content="#087A3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plataforma Estadual de Sustentabilidade">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://sustentabilidade-neon.vercel.app/quiz">
+  <meta property="og:title" content="Quiz de Contratações Sustentáveis">
+  <meta property="og:description" content="Pratique decisões de contratações públicas e consulte as fontes de cada resposta.">
+  <meta property="og:image" content="https://sustentabilidade-neon.vercel.app/og-image.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=20260903-public-header">
+  <link rel="stylesheet" href="quiz.css">
+  <script type="module" src="quiz.js"></script>
+</head>
+<body class="page-quiz">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Governo do Estado de São Paulo">
+        <img class="government-logo" src="assets/governo-sp-oficial.svg" alt="São Paulo — Governo do Estado. São Paulo são todos.">
+        <span class="secretaria">Secretaria de Gestão e Governo Digital</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="index.html"><span>Início</span></a>
+        <a href="criterios.html"><span>Critério</span></a>
+        <a href="glossario.html"><span>Glossário</span></a>
+        <a href="sobre.html"><span>Sobre</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="quiz-hero" aria-labelledby="quiz-title">
+      <div class="quiz-container quiz-hero-inner">
+        <nav class="quiz-breadcrumb" aria-label="Você está aqui">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Quiz</span>
+        </nav>
+        <h1 id="quiz-title">Quiz de Contratações<br class="quiz-title-break"> Sustentáveis</h1>
+        <p>Decida o que fazer em situações de compras públicas e descubra como aplicar os critérios de sustentabilidade.</p>
+      </div>
+    </section>
+
+    <noscript>
+      <p class="quiz-container quiz-noscript">Ative o JavaScript para jogar. Você também pode <a href="criterios.html">consultar os critérios de sustentabilidade</a>.</p>
+    </noscript>
+
+    <div class="quiz-container quiz-workspace" id="quiz-app" hidden>
+      <section class="quiz-card quiz-question-card" id="quiz-question" aria-labelledby="quiz-prompt">
+        <div class="quiz-question-meta">
+          <span id="quiz-counter"></span>
+          <span id="quiz-theme" class="quiz-theme"></span>
+        </div>
+        <p class="quiz-scenario" id="quiz-scenario"></p>
+        <h2 class="quiz-prompt" id="quiz-prompt" tabindex="-1"></h2>
+        <div class="quiz-options" id="quiz-options" role="group" aria-labelledby="quiz-prompt"></div>
+
+        <div class="quiz-feedback" id="quiz-feedback" tabindex="-1" role="group" aria-labelledby="quiz-feedback-title" aria-describedby="quiz-feedback-text" hidden>
+          <h3 id="quiz-feedback-title"></h3>
+          <p id="quiz-feedback-text"></p>
+          <a id="quiz-source" class="quiz-source" target="_blank" rel="noopener" aria-description="Abre em nova aba"></a>
+        </div>
+
+        <div class="quiz-navigation">
+          <button class="quiz-action quiz-action-secondary" id="quiz-prev" type="button">Anterior</button>
+          <button class="quiz-action quiz-action-primary" id="quiz-next" type="button">Próxima pergunta</button>
+        </div>
+      </section>
+
+      <section class="quiz-card quiz-result-card" id="quiz-result" aria-labelledby="quiz-result-title" hidden>
+        <h2 id="quiz-result-title" tabindex="-1">Resultado do quiz</h2>
+        <p id="quiz-result-score" class="quiz-result-score"></p>
+        <p id="quiz-result-summary"></p>
+        <h3>Respostas por pergunta</h3>
+        <ul id="quiz-review" class="quiz-review"></ul>
+        <div class="quiz-navigation quiz-result-actions">
+          <button class="quiz-action quiz-action-secondary" id="quiz-review-all" type="button">Revisar respostas</button>
+          <button class="quiz-action quiz-action-primary" id="quiz-replay" type="button">Refazer quiz</button>
+        </div>
+      </section>
+
+      <aside class="quiz-card quiz-sidebar" aria-labelledby="quiz-progress-title">
+        <h2 id="quiz-progress-title">Seu progresso</h2>
+        <div class="quiz-stats" aria-live="polite" aria-atomic="true">
+          <span id="quiz-intro-score"></span>
+          <strong id="quiz-correct"></strong>
+        </div>
+        <progress id="quiz-progress" aria-label="Perguntas respondidas" value="0"></progress>
+
+        <h3>Ir para uma pergunta</h3>
+        <div class="quiz-steps" id="quiz-steps" role="group" aria-label="Perguntas do quiz"></div>
+        <ul class="quiz-legend" aria-label="Legenda">
+          <li class="quiz-legend-correct">Acerto</li>
+          <li class="quiz-legend-incorrect">Erro</li>
+          <li class="quiz-legend-open">Em aberto</li>
+        </ul>
+        <button class="quiz-action quiz-action-primary quiz-view-result" id="quiz-view-result" type="button" hidden>Ver resultado</button>
+
+        <div class="quiz-storage">
+          <p id="quiz-storage-note">O progresso fica salvo neste navegador.</p>
+          <button class="quiz-reset" id="quiz-reset" type="button">Reiniciar progresso</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="rodape" class="quiz-footer">
+    <div class="quiz-container quiz-footer-inner">
+      <div class="footer-brand">
+        <img class="government-logo" src="assets/governo-sp-oficial-branco.svg" alt="São Paulo — Governo do Estado. São Paulo são todos.">
+      </div>
+      <nav aria-label="Conteúdos da plataforma">
+        <a href="criterios.html">Critérios</a>
+        <a href="glossario.html">Glossário</a>
+        <a href="ods.html">ODS</a>
+        <a href="acessibilidade.html">Acessibilidade</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
