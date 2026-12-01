@@ -9,6 +9,14 @@
         "paginas": [
           209
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "ano": 2026,
+        "paginas": [
+          10,
+          11
+        ]
       }
     ]
   },
@@ -22,6 +30,19 @@
         "paginas": [
           76,
           77
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Acessibilidade econômica da energia",
+    "conceito": "Condição em que o custo dos serviços energéticos permite sua utilização para atender às necessidades dos usuários. O acesso efetivo depende também de qualidade, continuidade e segurança do fornecimento.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10
         ]
       }
     ]
@@ -99,6 +120,33 @@
         "paginas": [
           80,
           82
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Água potável",
+    "conceito": "Água adequada ao consumo humano, que atende aos parâmetros de potabilidade e não apresenta riscos à saúde. A existência de água ou de conexão à rede de abastecimento, isoladamente, não comprova sua qualidade para consumo.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Aprendizagem ao longo da vida",
+    "conceito": "Formação contínua de capacidades cognitivas, sociais e culturais durante diferentes etapas da vida. Essa perspectiva amplia a compreensão da educação e destaca a importância de oportunidades educacionais sustentadas por políticas e condições institucionais adequadas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 4: Educação de qualidade",
+        "paginas": [
+          10,
+          11
         ]
       }
     ]
@@ -203,6 +251,122 @@
     ]
   },
   {
+    "termo": "Caderno ODS 1 — Erradicação da pobreza",
+    "conceito": "Publicação da série Caderno SILOG ODS que examina como as contratações públicas podem contribuir para a erradicação da pobreza. Aborda a pobreza como privação de renda, saúde, educação e condições de vida e relaciona essas dimensões aos instrumentos da Lei nº 14.133/2021.",
+    "tipo": "publicacao",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 1: Erradicação da pobreza",
+        "paginas": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 2 — Fome zero e agricultura sustentável",
+    "conceito": "Publicação da série Caderno SILOG ODS sobre a contribuição das contratações públicas para a fome zero e a agricultura sustentável. Apresenta a segurança alimentar como questão de acesso regular, qualidade e disponibilidade de alimentos e discute o poder de compra estatal nas cadeias de abastecimento.",
+    "tipo": "publicacao",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável",
+        "paginas": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 3 — Saúde e bem-estar",
+    "conceito": "Publicação da série Caderno SILOG ODS que relaciona a contratação pública à saúde e ao bem-estar. Examina fatores sociais e ambientais que influenciam a saúde e o papel do planejamento, da logística e da gestão de riscos na produção de resultados para a população.",
+    "tipo": "publicacao",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 3: Saúde e bem-estar",
+        "paginas": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 4 — Educação de qualidade",
+    "conceito": "Publicação da série Caderno SILOG ODS dedicada à educação de qualidade. Discute a contratação pública como suporte à política educacional, considerando infraestrutura, tecnologia, alimentação, transporte e ambientes inclusivos de aprendizagem.",
+    "tipo": "publicacao",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 4: Educação de qualidade",
+        "paginas": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 5 — Igualdade de gênero",
+    "conceito": "Publicação da série Caderno SILOG ODS sobre igualdade de gênero nas contratações públicas. Apresenta conceitos de cuidado, autonomia e inclusão e orientações para planejamento e acompanhamento de medidas admitidas pelo ordenamento jurídico.",
+    "tipo": "publicacao",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 5: Igualdade de gênero",
+        "paginas": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 6 — Água potável e saneamento",
+    "conceito": "Publicação da série Caderno SILOG ODS que relaciona as contratações públicas à água potável e ao saneamento. Apresenta medidas de eficiência hídrica, redução de perdas, aproveitamento pluvial, reúso seguro, proteção de mananciais e monitoramento dos resultados, considerando a necessidade e as condições de cada contratação.",
+    "tipo": "publicacao",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          1,
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 7 — Energia limpa e acessível",
+    "conceito": "Publicação da série Caderno SILOG ODS sobre energia limpa e acessível nas contratações públicas. Diferencia acesso, renovabilidade e eficiência e aborda equipamentos, modernização predial, geração renovável, continuidade do suprimento e medição da economia física e financeira.",
+    "tipo": "publicacao",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          1,
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Caderno ODS 8 — Trabalho decente e crescimento econômico",
+    "conceito": "Publicação da série Caderno SILOG ODS sobre trabalho decente e crescimento econômico. Diferencia criação de empregos e qualidade do trabalho e apresenta orientações de planejamento, seleção e fiscalização contratual relacionadas à proteção dos trabalhadores.",
+    "tipo": "publicacao",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          1
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Captação de água da chuva",
     "conceito": "Coleta de água pluvial para aproveitamento após tratamento apropriado ao uso pretendido. O manual recomenda estudar sua viabilidade técnica e econômica como alternativa para produzir água não potável e reduzir a demanda de abastecimento.",
     "ano": 2018,
@@ -211,6 +375,14 @@
         "material": "TCESP — Manual de Gestão Sustentável",
         "paginas": [
           19
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "ano": 2026,
+        "paginas": [
+          18,
+          24
         ]
       }
     ]
@@ -354,6 +526,20 @@
     ]
   },
   {
+    "termo": "Circularidade da água",
+    "conceito": "Abordagem que amplia o aproveitamento da água, incluindo captação de chuva e reúso seguro em finalidades não potáveis. Requer adequação à finalidade, tratamento, manutenção e controle dos riscos sanitários.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          18,
+          24
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Cláusulas antidiscriminatórias",
     "conceito": "Previsões contratuais que registram o compromisso de tratar trabalhadores com respeito, igualdade e dignidade, prevenindo discriminação. O guia recomenda sua inclusão para reforçar ambientes de trabalho seguros, acolhedores e compatíveis com os direitos humanos.",
     "ano": 2025,
@@ -490,6 +676,20 @@
     ]
   },
   {
+    "termo": "Conservação de energia",
+    "conceito": "Redução do consumo energético por melhorias técnicas ou mudanças nas práticas de utilização. Nas contratações, deve preservar a qualidade e a capacidade de atendimento do serviço público.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10,
+          18
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Consumo consciente",
     "conceito": "Uso de materiais e serviços com atenção à preservação dos recursos e à redução de desperdícios. No manual, integra a mudança das rotinas administrativas e a conscientização dos gestores e demais participantes da instituição.",
     "ano": 2018,
@@ -545,6 +745,39 @@
     ]
   },
   {
+    "termo": "Contratações públicas sensíveis a gênero (GRPP)",
+    "conceito": "Abordagem que considera a participação de empreendimentos liderados por mulheres, as condições de trabalho nas cadeias de fornecimento e os efeitos dos bens e serviços sobre suas usuárias. Sua aplicação deve respeitar as medidas admitidas pela legislação e pela regulamentação pertinentes.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 5: Igualdade de gênero",
+        "paginas": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Contrato de eficiência",
+    "conceito": "Contrato de serviços, que pode incluir obras e bens, voltado à redução de despesas correntes da Administração. A remuneração é proporcional à economia efetivamente obtida, apurada por parâmetros objetivos definidos para a contratação.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          23
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          23
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Controle social",
     "conceito": "Participação dos cidadãos no acompanhamento da gestão e da aplicação dos recursos públicos. O manual propõe ampliar o acesso às informações, apoiar o envio de relatos e aproximar a sociedade dos órgãos de fiscalização.",
     "ano": 2018,
@@ -553,6 +786,19 @@
         "material": "TCESP — Manual de Gestão Sustentável",
         "paginas": [
           36
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Crescimento econômico",
+    "conceito": "Aumento da produção econômica que, isoladamente, não assegura trabalho decente nem desenvolvimento sustentável. O ODS 8 articula crescimento e produtividade à eficiência de recursos e à proteção de direitos dos trabalhadores.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
         ]
       }
     ]
@@ -582,6 +828,13 @@
         "paginas": [
           82
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          22
+        ]
       }
     ]
   },
@@ -596,6 +849,13 @@
           169,
           170
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          11
+        ],
+        "ano": 2026
       }
     ]
   },
@@ -636,6 +896,32 @@
         "paginas": [
           10,
           44
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Desocupação",
+    "conceito": "Situação de quem não trabalha, procurou trabalho e estava disponível para assumi-lo. É um conceito usado no acompanhamento do mercado de trabalho e não equivale à informalidade.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Determinantes sociais da saúde",
+    "conceito": "Condições sociais, econômicas e ambientais que influenciam os resultados de saúde. Incluem renda, educação, trabalho, saneamento, alimentação, mobilidade e exposição a riscos, conectando diferentes políticas e contratações públicas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 3: Saúde e bem-estar",
+        "paginas": [
+          10
         ]
       }
     ]
@@ -713,6 +999,20 @@
     ]
   },
   {
+    "termo": "Economia do cuidado",
+    "conceito": "Conjunto de atividades de cuidado que sustenta a vida cotidiana e se relaciona à participação no trabalho. A distribuição desigual do cuidado, especialmente o não remunerado, pode limitar o tempo disponível para inserção profissional e desenvolvimento de competências das mulheres.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 5: Igualdade de gênero",
+        "paginas": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Economicidade",
     "conceito": "Avaliação da vantagem da contratação considerando resultados e benefícios, sem restringi-la ao menor preço inicial. A cartilha relaciona o princípio à escolha de soluções que também tragam vantagens ambientais, econômicas e sociais.",
     "ano": 2025,
@@ -739,6 +1039,21 @@
     ]
   },
   {
+    "termo": "Educação de qualidade",
+    "conceito": "Processo de formação que depende de oportunidades equitativas, ambientes adequados de aprendizagem e condições materiais e institucionais para o ensino. Nas contratações, envolve a articulação entre infraestrutura, tecnologia, alimentação, transporte e objetivos pedagógicos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 4: Educação de qualidade",
+        "paginas": [
+          8,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Eficiência energética",
     "conceito": "Capacidade de fornecer o desempenho desejado com menor consumo de energia. A etiquetagem indica índices de eficiência e consumo dos produtos abrangidos, apoiando a comparação e a definição dos requisitos técnicos aplicáveis à aquisição.",
     "ano": 2025,
@@ -749,6 +1064,55 @@
           86,
           87,
           88
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Eficiência hídrica",
+    "conceito": "Uso da água de modo a reduzir desperdícios e consumo desnecessário, preservando as condições sanitárias e o funcionamento dos serviços. Nas instalações públicas, pode envolver equipamentos economizadores, medição e controle de vazamentos.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          11,
+          18,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Emprego formal",
+    "conceito": "Vínculo de trabalho registrado que assegura acesso à proteção trabalhista e previdenciária correspondente. A formalização é uma dimensão da qualidade do trabalho, acompanhada de remuneração, jornada, segurança e outros direitos.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Energia",
+    "conceito": "Grandeza associada à realização de trabalho ou à transferência de calor. No acompanhamento do consumo elétrico, é usualmente expressa em quilowatt-hora (kWh); não se confunde com a potência dos equipamentos.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10,
+          11
         ]
       }
     ]
@@ -776,6 +1140,13 @@
         "paginas": [
           170
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 5: Igualdade de gênero",
+        "paginas": [
+          22
+        ],
+        "ano": 2026
       }
     ]
   },
@@ -790,6 +1161,26 @@
           29,
           82
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          21
+        ],
+        "ano": 2026
+      }
+    ]
+  },
+  {
+    "termo": "Escala de Experiência de Insegurança Alimentar (FIES)",
+    "conceito": "Instrumento que identifica restrições de acesso à alimentação a partir das experiências relatadas pelas pessoas. Permite reconhecer insegurança alimentar mesmo quando a oferta agregada de alimentos é suficiente.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável",
+        "paginas": [
+          11
+        ]
       }
     ]
   },
@@ -802,6 +1193,27 @@
         "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
         "paginas": [
           209
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "ano": 2026,
+        "paginas": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Estresse hídrico",
+    "conceito": "Indicador da pressão das retiradas de água doce sobre os recursos disponíveis, levando em conta as necessidades de vazão ambiental. Integra o acompanhamento da sustentabilidade do uso da água no ODS 6.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          16
         ]
       }
     ]
@@ -831,6 +1243,13 @@
         "paginas": [
           87,
           88
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          24
         ]
       }
     ]
@@ -875,6 +1294,20 @@
     ]
   },
   {
+    "termo": "Fome",
+    "conceito": "Privação alimentar que não decorre apenas da quantidade de alimentos disponíveis. Pode resultar de restrições de renda, desigualdades de acesso, instabilidade do abastecimento e fragilidades nos sistemas de provisão de alimentos.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável",
+        "paginas": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Gestão de frota veicular",
     "conceito": "Organização e acompanhamento dos veículos próprios ou locados usados no serviço público. Abrange custos de manutenção e operação, renovação, registro das viagens e utilização dos condutores para atender à demanda com menor despesa.",
     "ano": 2018,
@@ -898,6 +1331,86 @@
           32,
           33,
           34
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Igualdade de gênero",
+    "conceito": "Condição em que o reconhecimento de direitos se acompanha de oportunidades e meios efetivos para exercê-los. Envolve distribuição de recursos, reconhecimento social, participação nas decisões e enfrentamento das desigualdades no trabalho e da violência.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 5: Igualdade de gênero",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Índice de Pobreza Multidimensional (IPM)",
+    "conceito": "Indicador que combina a proporção de pessoas em pobreza multidimensional e a intensidade das privações que enfrentam. Considera dimensões de saúde, educação e padrão de vida; sua redução representa melhora nas condições avaliadas.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 1: Erradicação da pobreza",
+        "paginas": [
+          16,
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Informalidade",
+    "conceito": "Situação de ocupação sem registro ou sem a cobertura de proteção social correspondente. No acompanhamento do ODS 8, é distinta da desocupação e ajuda a avaliar a qualidade da inserção no mercado de trabalho.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Iniquidades em saúde",
+    "conceito": "Desigualdades sistemáticas de saúde entre grupos populacionais, associadas a diferenças de exposição a riscos, prevenção, continuidade do cuidado e proteção social. Evidenciam limites de políticas centradas apenas na oferta assistencial.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 3: Saúde e bem-estar",
+        "paginas": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Intensidade de consumo hídrico",
+    "conceito": "Volume de água consumido por unidade de utilização ou serviço, como litros por ocupante-dia, aluno-dia ou leito-dia. A comparação entre períodos exige considerar ocupação, sazonalidade e condições de uso.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "paginas": [
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Intensidade energética",
+    "conceito": "Quantidade de energia consumida por unidade de atividade ou de serviço prestado. Sua aplicação depende de uma unidade de referência definida e de condições comparáveis de operação.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10,
+          18
         ]
       }
     ]
@@ -1040,6 +1553,45 @@
     ]
   },
   {
+    "termo": "Matriz elétrica",
+    "conceito": "Composição das fontes utilizadas no suprimento de eletricidade. Distingue-se da matriz energética, que também considera combustíveis e outros usos de energia.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Matriz energética",
+    "conceito": "Conjunto das fontes de energia utilizadas em diferentes atividades, incluindo eletricidade, transportes e usos térmicos. Sua composição abrange um universo mais amplo que o da matriz elétrica.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Medição e verificação (M&V)",
+    "conceito": "Procedimentos para apurar o resultado de intervenções de eficiência, comparando o consumo observado com uma referência ajustada às condições de operação. O plano define limites da avaliação, instrumentos, ajustes, incertezas e critérios de aceitação.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          23
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Mercúrio metálico",
     "conceito": "Forma metálica do mercúrio, substância de risco à saúde e ao meio ambiente. O guia descreve a habilitação perante o Ibama e os controles documentais das operações abrangidas pela Instrução Normativa Ibama nº 26/2024.",
     "ano": 2025,
@@ -1063,6 +1615,13 @@
         "paginas": [
           149,
           150
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          24
         ]
       }
     ]
@@ -1205,6 +1764,32 @@
     ]
   },
   {
+    "termo": "Pobreza energética",
+    "conceito": "Insuficiência de acesso aos serviços energéticos necessários à vida cotidiana. Pode ocorrer por falta de fornecimento, custo excessivo ou instalações inadequadas, mesmo quando existe conexão à rede.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Pobreza multidimensional",
+    "conceito": "Situação de privação que envolve, além da renda, condições de saúde, educação e padrão de vida. Essa abordagem permite avaliar como serviços públicos e contratações podem contribuir para enfrentar diferentes dimensões da pobreza.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 1: Erradicação da pobreza",
+        "paginas": [
+          16
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Política Nacional de Resíduos Sólidos (PNRS)",
     "conceito": "Lei que organiza a gestão de resíduos no Brasil sob a responsabilidade compartilhada entre poder público, empresas e cidadãos (Lei 12.305/2010). Fixa a ordem de prioridade: não geração, redução, reutilização, reciclagem, tratamento e, por último, disposição final ambientalmente adequada dos rejeitos.",
     "ano": 2025,
@@ -1220,6 +1805,20 @@
     ]
   },
   {
+    "termo": "Potência",
+    "conceito": "Taxa de transformação ou transferência de energia ao longo do tempo, usualmente expressa em quilowatts (kW). A potência instalada indica capacidade, mas não determina, sozinha, a quantidade de energia efetivamente gerada ou consumida.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10,
+          17
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Processo Produtivo Básico (PPB)",
     "conceito": "Conjunto mínimo de operações fabris que caracteriza a industrialização de um produto. No regime descrito pelo guia, pode ser usado, conforme a regulamentação, para enquadrar um produto manufaturado como nacional para as margens de preferência.",
     "ano": 2025,
@@ -1230,6 +1829,19 @@
           37,
           38,
           39
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Produtividade do trabalho",
+    "conceito": "Relação entre o produto gerado e o número de pessoas ocupadas ou de horas trabalhadas. É uma dimensão do desempenho econômico que deve ser analisada juntamente com as condições de trabalho e o uso de recursos.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
         ]
       }
     ]
@@ -1297,6 +1909,13 @@
         "material": "AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.",
         "paginas": [
           70
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          24
         ]
       }
     ]
@@ -1462,6 +2081,33 @@
         "paginas": [
           51
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "ano": 2026,
+        "paginas": [
+          23
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "ano": 2026,
+        "paginas": [
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Renovabilidade",
+    "conceito": "Capacidade de uma fonte de energia se recompor naturalmente em prazo compatível com sua utilização. A renovabilidade não elimina a necessidade de avaliar emissões, materiais, ocupação do solo e resíduos ao longo do ciclo de vida.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          10
+        ]
       }
     ]
   },
@@ -1489,6 +2135,13 @@
           169,
           170
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 5: Igualdade de gênero",
+        "paginas": [
+          22
+        ],
+        "ano": 2026
       }
     ]
   },
@@ -1637,6 +2290,20 @@
     ]
   },
   {
+    "termo": "Resiliência energética",
+    "conceito": "Capacidade de manter ou recuperar o funcionamento de serviços diante de interrupções ou outras perturbações do suprimento. Em instalações críticas, envolve examinar autonomia, cargas essenciais, armazenamento e alimentação de emergência.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          17,
+          18
+        ]
+      }
+    ]
+  },
+  {
     "termo": "Resolução da Diretoria Colegiada (RDC)",
     "conceito": "Tipo de ato normativo da Diretoria Colegiada da Anvisa. Nos exemplos do guia, as RDCs disciplinam boas práticas, regularização de produtos sujeitos à vigilância sanitária e procedimentos como o gerenciamento de resíduos de serviços de saúde.",
     "ano": 2025,
@@ -1660,6 +2327,14 @@
         "material": "TCESP — Manual de Gestão Sustentável",
         "paginas": [
           19
+        ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "ano": 2026,
+        "paginas": [
+          18,
+          24
         ]
       }
     ]
@@ -1688,6 +2363,13 @@
         "paginas": [
           231
         ]
+      },
+      {
+        "material": "SGGD-SP — Caderno ODS 6: Água potável e saneamento",
+        "ano": 2026,
+        "paginas": [
+          10
+        ]
       }
     ]
   },
@@ -1701,6 +2383,46 @@
         "paginas": [
           131,
           132
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Saúde e bem-estar",
+    "conceito": "Condição multidimensional influenciada pelas circunstâncias de vida, pelo ambiente e pela organização das políticas públicas. Sua promoção envolve prevenção, equidade, segurança sanitária e acesso ao cuidado, além do atendimento de doenças.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 3: Saúde e bem-estar",
+        "paginas": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Segurança alimentar e nutricional",
+    "conceito": "Condição de acesso físico e econômico a alimentos adequados, seguros e nutritivos, com regularidade ao longo do tempo. Envolve tanto a disponibilidade dos alimentos quanto as condições efetivas de acesso e utilização.",
+    "ano": 2025,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável",
+        "paginas": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Selo Procel",
+    "conceito": "Endosso voluntário relacionado ao desempenho energético de produtos. Distingue-se dos requisitos mínimos obrigatórios e da informação comparativa da ENCE/PBE; sua utilização nas contratações deve considerar os meios de comprovação admitidos e a equivalência pertinente.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          24
         ]
       }
     ]
@@ -1791,6 +2513,19 @@
     ]
   },
   {
+    "termo": "Taxa de autoconsumo",
+    "conceito": "Proporção da energia gerada no próprio local que é utilizada na unidade, em relação ao total gerado. Exige medição que permita distinguir geração, consumo e energia enviada à rede, evitando dupla contagem.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 7: Energia limpa e acessível",
+        "paginas": [
+          21
+        ]
+      }
+    ]
+  },
+  {
     "termo": "TCO Certified",
     "conceito": "Certificação de sustentabilidade de produtos de tecnologia, como computadores, monitores, tablets e smartphones. A cartilha destaca critérios de eficiência energética, ergonomia, durabilidade e reciclabilidade, com verificação independente antes e depois da certificação.",
     "ano": 2025,
@@ -1828,6 +2563,45 @@
           48,
           49,
           50
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Trabalho análogo ao de escravo",
+    "conceito": "Exploração caracterizada por trabalho forçado, jornada exaustiva, condições degradantes ou restrição de locomoção, conforme o enquadramento legal. O caderno relaciona sua prevenção à proteção do trabalho nas contratações públicas.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Trabalho decente",
+    "conceito": "Trabalho produtivo e adequadamente remunerado, exercido com liberdade, equidade, segurança e dignidade. Abrange emprego, direitos no trabalho, proteção social e diálogo social, indo além da existência de um vínculo formal.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "termo": "Trabalho infantil",
+    "conceito": "Trabalho realizado abaixo da idade mínima legal ou em condições proibidas para crianças e adolescentes. O caderno destaca a vedação ao trabalho de menores de 16 anos, ressalvada a aprendizagem a partir dos 14 anos.",
+    "ano": 2026,
+    "fontes": [
+      {
+        "material": "SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico",
+        "paginas": [
+          10
         ]
       }
     ]
