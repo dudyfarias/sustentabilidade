@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Glossário da Plataforma Estadual de Sustentabilidade: 133 termos de contratações públicas sustentáveis com conceito, ano, material e páginas da fonte." />
+  <meta name="description" content="Glossário da Plataforma Estadual de Sustentabilidade: 181 termos de contratações públicas sustentáveis com conceitos, publicações e referências aos materiais de origem." />
   <title>Glossário — Plataforma Estadual de Sustentabilidade</title>
   <link rel="canonical" href="https://sustentabilidade-neon.vercel.app/glossario" />
   <meta name="theme-color" content="#087A3E" />
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:url" content="https://sustentabilidade-neon.vercel.app/glossario" />
   <meta property="og:title" content="Glossário de Sustentabilidade" />
-  <meta property="og:description" content="Glossário da Plataforma Estadual de Sustentabilidade: 133 termos de contratações públicas sustentáveis explicados de forma simples e objetiva." />
+  <meta property="og:description" content="Glossário da Plataforma Estadual de Sustentabilidade: 181 termos de contratações públicas sustentáveis explicados de forma simples e objetiva." />
   <meta property="og:image" content="https://sustentabilidade-neon.vercel.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -21,7 +21,7 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Glossário de Sustentabilidade" />
-  <meta name="twitter:description" content="Glossário da Plataforma Estadual de Sustentabilidade: 133 termos de contratações públicas sustentáveis explicados de forma simples e objetiva." />
+  <meta name="twitter:description" content="Glossário da Plataforma Estadual de Sustentabilidade: 181 termos de contratações públicas sustentáveis explicados de forma simples e objetiva." />
   <meta name="twitter:image" content="https://sustentabilidade-neon.vercel.app/og-image.png" />
 
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -30,7 +30,7 @@
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="styles.css?v=20261127-glossario" />
+  <link rel="stylesheet" href="styles.css?v=20261130-glossario-ods" />
 </head>
 <body>
 
@@ -77,7 +77,7 @@
       <span class="ajuda-icone" aria-hidden="true"><i class="fa-solid fa-book-open"></i></span>
       <p class="ajuda-eyebrow">Glossário</p>
       <h1>O que significa <span>esse termo?</span></h1>
-      <p class="ajuda-sub">133 termos de contratações públicas sustentáveis com conceito e links para as páginas dos materiais consultados.</p>
+      <p class="ajuda-sub">181 termos e publicações sobre contratações públicas sustentáveis, com definições e links para os materiais consultados.</p>
 
       <form class="ajuda-busca" id="glossario-form" role="search">
         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
@@ -124,17 +124,25 @@
   </nav>
 
   <section class="container">
-    <div class="chips-row ajuda-chips" role="group" aria-label="Filtrar por material de referência">
+    <div class="chips-row ajuda-chips glossario-materiais" role="group" aria-label="Filtrar por material de referência">
     <!-- glossario:materiais:inicio -->
-      <button class="chip active" type="button" data-term-material-filter="todos" aria-pressed="true">Todos os materiais <span class="chip-num">133</span></button>
+      <button class="chip active" type="button" data-term-material-filter="todos" aria-pressed="true">Todos os materiais <span class="chip-num">181</span></button>
       <button class="chip" type="button" data-term-material-filter="agu-2024" aria-pressed="false">AGU 2024 <span class="chip-num">12</span></button>
       <button class="chip" type="button" data-term-material-filter="agu-2025" aria-pressed="false">AGU 2025 <span class="chip-num">84</span></button>
       <button class="chip" type="button" data-term-material-filter="pge-sp" aria-pressed="false">PGE-SP <span class="chip-num">18</span></button>
       <button class="chip" type="button" data-term-material-filter="tcesp" aria-pressed="false">TCESP <span class="chip-num">20</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-1" aria-pressed="false">Caderno ODS 1 <span class="chip-num">3</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-2" aria-pressed="false">Caderno ODS 2 <span class="chip-num">4</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-3" aria-pressed="false">Caderno ODS 3 <span class="chip-num">4</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-4" aria-pressed="false">Caderno ODS 4 <span class="chip-num">3</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-5" aria-pressed="false">Caderno ODS 5 <span class="chip-num">6</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-6" aria-pressed="false">Caderno ODS 6 <span class="chip-num">13</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-7" aria-pressed="false">Caderno ODS 7 <span class="chip-num">21</span></button>
+      <button class="chip" type="button" data-term-material-filter="caderno-ods-8" aria-pressed="false">Caderno ODS 8 <span class="chip-num">11</span></button>
     <!-- glossario:materiais:fim -->
     </div>
 
-    <p class="ajuda-contagem" role="status" aria-atomic="true"><span id="term-count">133</span> <span id="term-count-label">termos no glossário</span></p>
+    <p class="ajuda-contagem" role="status" aria-atomic="true"><span id="term-count">181</span> <span id="term-count-label">termos no glossário</span></p>
 
     <div class="termo-lista" id="term-grid">
     <!-- glossario:termos:inicio -->
@@ -142,10 +150,10 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-A">A</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">9 termos</span>
+          <span class="letra-contagem">12 termos</span>
         </div>
         <div class="termo-grid">
-        <article class="termo-card" id="termo-abastecimento-de-agua-potavel" data-term-initial="A" data-term-material="agu-2024">
+        <article class="termo-card" id="termo-abastecimento-de-agua-potavel" data-term-initial="A" data-term-material="agu-2024 caderno-ods-6">
           <h3>Abastecimento de água potável</h3>
           <p class="termo-definicao">Conjunto de atividades, infraestruturas e instalações que asseguram o abastecimento público de água potável, da captação até as ligações prediais e os instrumentos de medição. Integra os serviços de saneamento básico.</p>
           <div class="termo-fontes">
@@ -153,6 +161,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2024</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2024.pdf#page=209" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed., página 209 (PDF)">209</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -164,6 +178,18 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=76" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 76 (PDF)">76</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=77" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 77 (PDF)">77</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-acessibilidade-economica-da-energia" data-term-initial="A" data-term-material="caderno-ods-7">
+          <h3>Acessibilidade econômica da energia</h3>
+          <p class="termo-definicao">Condição em que o custo dos serviços energéticos permite sua utilização para atender às necessidades dos usuários. O acesso efetivo depende também de qualidade, continuidade e segurança do fornecimento.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -227,6 +253,30 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-agua-potavel" data-term-initial="A" data-term-material="caderno-ods-6">
+          <h3>Água potável</h3>
+          <p class="termo-definicao">Água adequada ao consumo humano, que atende aos parâmetros de potabilidade e não apresenta riscos à saúde. A existência de água ou de conexão à rede de abastecimento, isoladamente, não comprova sua qualidade para consumo.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-aprendizagem-ao-longo-da-vida" data-term-initial="A" data-term-material="caderno-ods-4">
+          <h3>Aprendizagem ao longo da vida</h3>
+          <p class="termo-definicao">Formação contínua de capacidades cognitivas, sociais e culturais durante diferentes etapas da vida. Essa perspectiva amplia a compreensão da educação e destaca a importância de oportunidades educacionais sustentadas por políticas e condições institucionais adequadas.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 4: Educação de qualidade</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/#p=10" aria-label="SGGD-SP — Caderno ODS 4: Educação de qualidade, página 10 (visualizador)">10</a>, <a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/#p=11" aria-label="SGGD-SP — Caderno ODS 4: Educação de qualidade, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-aquisicoes-circulares" data-term-initial="A" data-term-material="pge-sp">
           <h3>Aquisições circulares</h3>
           <p class="termo-definicao">Abordagem de compra que favorece produtos passíveis de reutilização, reciclagem ou compostagem. A cartilha a relaciona à economia circular e à ampliação dos benefícios ambientais produzidos pelas decisões de contratação pública.</p>
@@ -277,7 +327,7 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-C">C</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">32 termos</span>
+          <span class="letra-contagem">45 termos</span>
         </div>
         <div class="termo-grid">
         <article class="termo-card" id="termo-cadastro-nacional-da-agricultura-familiar" data-term-initial="C" data-term-material="agu-2025">
@@ -324,7 +374,103 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-captacao-de-agua-da-chuva" data-term-initial="C" data-term-material="tcesp">
+        <article class="termo-card" id="termo-caderno-ods-1-erradicacao-da-pobreza" data-term-initial="C" data-term-material="caderno-ods-1">
+          <h3>Caderno ODS 1 — Erradicação da pobreza</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS que examina como as contratações públicas podem contribuir para a erradicação da pobreza. Aborda a pobreza como privação de renda, saúde, educação e condições de vida e relaciona essas dimensões aos instrumentos da Lei nº 14.133/2021.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 1: Erradicação da pobreza</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/rloi/#p=1" aria-label="SGGD-SP — Caderno ODS 1: Erradicação da pobreza, página 1 (visualizador)">1</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/rloi/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-2-fome-zero-e-agricultura-sustentavel" data-term-initial="C" data-term-material="caderno-ods-2">
+          <h3>Caderno ODS 2 — Fome zero e agricultura sustentável</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS sobre a contribuição das contratações públicas para a fome zero e a agricultura sustentável. Apresenta a segurança alimentar como questão de acesso regular, qualidade e disponibilidade de alimentos e discute o poder de compra estatal nas cadeias de abastecimento.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/#p=1" aria-label="SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável, página 1 (visualizador)">1</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-3-saude-e-bem-estar" data-term-initial="C" data-term-material="caderno-ods-3">
+          <h3>Caderno ODS 3 — Saúde e bem-estar</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS que relaciona a contratação pública à saúde e ao bem-estar. Examina fatores sociais e ambientais que influenciam a saúde e o papel do planejamento, da logística e da gestão de riscos na produção de resultados para a população.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 3: Saúde e bem-estar</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/#p=1" aria-label="SGGD-SP — Caderno ODS 3: Saúde e bem-estar, página 1 (visualizador)">1</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-4-educacao-de-qualidade" data-term-initial="C" data-term-material="caderno-ods-4">
+          <h3>Caderno ODS 4 — Educação de qualidade</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS dedicada à educação de qualidade. Discute a contratação pública como suporte à política educacional, considerando infraestrutura, tecnologia, alimentação, transporte e ambientes inclusivos de aprendizagem.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 4: Educação de qualidade</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/#p=1" aria-label="SGGD-SP — Caderno ODS 4: Educação de qualidade, página 1 (visualizador)">1</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-5-igualdade-de-genero" data-term-initial="C" data-term-material="caderno-ods-5">
+          <h3>Caderno ODS 5 — Igualdade de gênero</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS sobre igualdade de gênero nas contratações públicas. Apresenta conceitos de cuidado, autonomia e inclusão e orientações para planejamento e acompanhamento de medidas admitidas pelo ordenamento jurídico.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 5: Igualdade de gênero</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=1" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 1 (PDF)">1</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_5_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-6-agua-potavel-e-saneamento" data-term-initial="C" data-term-material="caderno-ods-6">
+          <h3>Caderno ODS 6 — Água potável e saneamento</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS que relaciona as contratações públicas à água potável e ao saneamento. Apresenta medidas de eficiência hídrica, redução de perdas, aproveitamento pluvial, reúso seguro, proteção de mananciais e monitoramento dos resultados, considerando a necessidade e as condições de cada contratação.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=1" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 1 (PDF)">1</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=3" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 3 (PDF)">3</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=5" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 5 (PDF)">5</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-7-energia-limpa-e-acessivel" data-term-initial="C" data-term-material="caderno-ods-7">
+          <h3>Caderno ODS 7 — Energia limpa e acessível</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS sobre energia limpa e acessível nas contratações públicas. Diferencia acesso, renovabilidade e eficiência e aborda equipamentos, modernização predial, geração renovável, continuidade do suprimento e medição da economia física e financeira.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=1" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 1 (PDF)">1</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=3" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 3 (PDF)">3</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=5" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 5 (PDF)">5</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-caderno-ods-8-trabalho-decente-e-crescimento-economico" data-term-initial="C" data-term-material="caderno-ods-8">
+          <h3>Caderno ODS 8 — Trabalho decente e crescimento econômico</h3>
+          <p class="termo-definicao">Publicação da série Caderno SILOG ODS sobre trabalho decente e crescimento econômico. Diferencia criação de empregos e qualidade do trabalho e apresenta orientações de planejamento, seleção e fiscalização contratual relacionadas à proteção dos trabalhadores.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=1" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 1 (PDF)">1</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-captacao-de-agua-da-chuva" data-term-initial="C" data-term-material="tcesp caderno-ods-6">
           <h3>Captação de água da chuva</h3>
           <p class="termo-definicao">Coleta de água pluvial para aproveitamento após tratamento apropriado ao uso pretendido. O manual recomenda estudar sua viabilidade técnica e econômica como alternativa para produzir água não potável e reduzir a demanda de abastecimento.</p>
           <div class="termo-fontes">
@@ -332,6 +478,12 @@
             <div><dt>Material</dt><dd>TCESP — Manual de Gestão Sustentável</dd></div>
             <div><dt>Ano</dt><dd>2018</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Manual-Sustentabilidade-TCESP.pdf#page=19" aria-label="TCESP — Manual de Gestão Sustentável, página 19 (PDF)">19</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 18 (PDF)">18</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -446,6 +598,18 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-circularidade-da-agua" data-term-initial="C" data-term-material="caderno-ods-6">
+          <h3>Circularidade da água</h3>
+          <p class="termo-definicao">Abordagem que amplia o aproveitamento da água, incluindo captação de chuva e reúso seguro em finalidades não potáveis. Requer adequação à finalidade, tratamento, manutenção e controle dos riscos sanitários.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 18 (PDF)">18</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-clausulas-antidiscriminatorias" data-term-initial="C" data-term-material="agu-2025">
           <h3>Cláusulas antidiscriminatórias</h3>
           <p class="termo-definicao">Previsões contratuais que registram o compromisso de tratar trabalhadores com respeito, igualdade e dignidade, prevenindo discriminação. O guia recomenda sua inclusão para reforçar ambientes de trabalho seguros, acolhedores e compatíveis com os direitos humanos.</p>
@@ -556,6 +720,18 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-conservacao-de-energia" data-term-initial="C" data-term-material="caderno-ods-7">
+          <h3>Conservação de energia</h3>
+          <p class="termo-definicao">Redução do consumo energético por melhorias técnicas ou mudanças nas práticas de utilização. Nas contratações, deve preservar a qualidade e a capacidade de atendimento do serviço público.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 18 (PDF)">18</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-consumo-consciente" data-term-initial="C" data-term-material="tcesp">
           <h3>Consumo consciente</h3>
           <p class="termo-definicao">Uso de materiais e serviços com atenção à preservação dos recursos e à redução de desperdícios. No manual, integra a mudança das rotinas administrativas e a conscientização dos gestores e demais participantes da instituição.</p>
@@ -600,6 +776,36 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-contratacoes-publicas-sensiveis-a-genero" data-term-initial="C" data-term-material="caderno-ods-5">
+          <h3>Contratações públicas sensíveis a gênero (GRPP)</h3>
+          <p class="termo-definicao">Abordagem que considera a participação de empreendimentos liderados por mulheres, as condições de trabalho nas cadeias de fornecimento e os efeitos dos bens e serviços sobre suas usuárias. Sua aplicação deve respeitar as medidas admitidas pela legislação e pela regulamentação pertinentes.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 5: Igualdade de gênero</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_5_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-contrato-de-eficiencia" data-term-initial="C" data-term-material="caderno-ods-6 caderno-ods-7">
+          <h3>Contrato de eficiência</h3>
+          <p class="termo-definicao">Contrato de serviços, que pode incluir obras e bens, voltado à redução de despesas correntes da Administração. A remuneração é proporcional à economia efetivamente obtida, apurada por parâmetros objetivos definidos para a contratação.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=23" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 23 (PDF)">23</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=23" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 23 (PDF)">23</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-controle-social" data-term-initial="C" data-term-material="tcesp">
           <h3>Controle social</h3>
           <p class="termo-definicao">Participação dos cidadãos no acompanhamento da gestão e da aplicação dos recursos públicos. O manual propõe ampliar o acesso às informações, apoiar o envio de relatos e aproximar a sociedade dos órgãos de fiscalização.</p>
@@ -608,6 +814,18 @@
             <div><dt>Material</dt><dd>TCESP — Manual de Gestão Sustentável</dd></div>
             <div><dt>Ano</dt><dd>2018</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Manual-Sustentabilidade-TCESP.pdf#page=36" aria-label="TCESP — Manual de Gestão Sustentável, página 36 (PDF)">36</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-crescimento-economico" data-term-initial="C" data-term-material="caderno-ods-8">
+          <h3>Crescimento econômico</h3>
+          <p class="termo-definicao">Aumento da produção econômica que, isoladamente, não assegura trabalho decente nem desenvolvimento sustentável. O ODS 8 articula crescimento e produtividade à eficiência de recursos e à proteção de direitos dos trabalhadores.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -622,7 +840,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-custo-total-de-propriedade" data-term-initial="C" data-term-material="pge-sp">
+        <article class="termo-card" id="termo-custo-total-de-propriedade" data-term-initial="C" data-term-material="pge-sp caderno-ods-7">
           <h3>Custo total de propriedade (TCO)</h3>
           <p class="termo-definicao">Abordagem que considera despesas associadas à posse e ao uso do objeto além do preço inicial. A cartilha inclui custos de manutenção e descarte na avaliação das vantagens da contratação para a Administração.</p>
           <div class="termo-fontes">
@@ -630,6 +848,12 @@
             <div><dt>Material</dt><dd>PGE-SP — Cartilha de Contratações Sustentáveis</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Cartilha_Contratacoes_Sustentaveis_PGE.pdf#page=82" aria-label="PGE-SP — Cartilha de Contratações Sustentáveis, página 82 (PDF)">82</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=22" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 22 (PDF)">22</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -640,10 +864,10 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-D">D</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">8 termos</span>
+          <span class="letra-contagem">10 termos</span>
         </div>
         <div class="termo-grid">
-        <article class="termo-card" id="termo-dedicacao-exclusiva-de-mao-de-obra" data-term-initial="D" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-dedicacao-exclusiva-de-mao-de-obra" data-term-initial="D" data-term-material="agu-2025 caderno-ods-8">
           <h3>Dedicação exclusiva de mão de obra</h3>
           <p class="termo-definicao">Regime de execução de serviços com trabalhadores alocados à disposição da contratante nas condições previstas no contrato. É um dos pressupostos da reserva de vagas para mulheres em situação de violência doméstica prevista para certas contratações federais.</p>
           <div class="termo-fontes">
@@ -651,6 +875,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=169" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 169 (PDF)">169</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=170" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 170 (PDF)">170</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -684,6 +914,30 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=10" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 10 (PDF)">10</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=44" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 44 (PDF)">44</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-desocupacao" data-term-initial="D" data-term-material="caderno-ods-8">
+          <h3>Desocupação</h3>
+          <p class="termo-definicao">Situação de quem não trabalha, procurou trabalho e estava disponível para assumi-lo. É um conceito usado no acompanhamento do mercado de trabalho e não equivale à informalidade.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-determinantes-sociais-da-saude" data-term-initial="D" data-term-material="caderno-ods-3">
+          <h3>Determinantes sociais da saúde</h3>
+          <p class="termo-definicao">Condições sociais, econômicas e ambientais que influenciam os resultados de saúde. Incluem renda, educação, trabalho, saneamento, alimentação, mobilidade e exposição a riscos, conectando diferentes políticas e contratações públicas.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 3: Saúde e bem-estar</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/#p=10" aria-label="SGGD-SP — Caderno ODS 3: Saúde e bem-estar, página 10 (visualizador)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -738,7 +992,7 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-E">E</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">10 termos</span>
+          <span class="letra-contagem">17 termos</span>
         </div>
         <div class="termo-grid">
         <article class="termo-card" id="termo-economia-circular" data-term-initial="E" data-term-material="pge-sp">
@@ -749,6 +1003,18 @@
             <div><dt>Material</dt><dd>PGE-SP — Cartilha de Contratações Sustentáveis</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Cartilha_Contratacoes_Sustentaveis_PGE.pdf#page=18" aria-label="PGE-SP — Cartilha de Contratações Sustentáveis, página 18 (PDF)">18</a>, <a href="assets/documents/Cartilha_Contratacoes_Sustentaveis_PGE.pdf#page=28" aria-label="PGE-SP — Cartilha de Contratações Sustentáveis, página 28 (PDF)">28</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-economia-do-cuidado" data-term-initial="E" data-term-material="caderno-ods-5">
+          <h3>Economia do cuidado</h3>
+          <p class="termo-definicao">Conjunto de atividades de cuidado que sustenta a vida cotidiana e se relaciona à participação no trabalho. A distribuição desigual do cuidado, especialmente o não remunerado, pode limitar o tempo disponível para inserção profissional e desenvolvimento de competências das mulheres.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 5: Igualdade de gênero</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_5_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -774,7 +1040,19 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-eficiencia-energetica" data-term-initial="E" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-educacao-de-qualidade" data-term-initial="E" data-term-material="caderno-ods-4">
+          <h3>Educação de qualidade</h3>
+          <p class="termo-definicao">Processo de formação que depende de oportunidades equitativas, ambientes adequados de aprendizagem e condições materiais e institucionais para o ensino. Nas contratações, envolve a articulação entre infraestrutura, tecnologia, alimentação, transporte e objetivos pedagógicos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 4: Educação de qualidade</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/#p=8" aria-label="SGGD-SP — Caderno ODS 4: Educação de qualidade, página 8 (visualizador)">8</a>, <a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/#p=10" aria-label="SGGD-SP — Caderno ODS 4: Educação de qualidade, página 10 (visualizador)">10</a>, <a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/#p=11" aria-label="SGGD-SP — Caderno ODS 4: Educação de qualidade, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_4_SGGD/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-eficiencia-energetica" data-term-initial="E" data-term-material="agu-2025 caderno-ods-7">
           <h3>Eficiência energética</h3>
           <p class="termo-definicao">Capacidade de fornecer o desempenho desejado com menor consumo de energia. A etiquetagem indica índices de eficiência e consumo dos produtos abrangidos, apoiando a comparação e a definição dos requisitos técnicos aplicáveis à aquisição.</p>
           <div class="termo-fontes">
@@ -782,6 +1060,48 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=86" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 86 (PDF)">86</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=87" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 87 (PDF)">87</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=88" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 88 (PDF)">88</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-eficiencia-hidrica" data-term-initial="E" data-term-material="caderno-ods-6">
+          <h3>Eficiência hídrica</h3>
+          <p class="termo-definicao">Uso da água de modo a reduzir desperdícios e consumo desnecessário, preservando as condições sanitárias e o funcionamento dos serviços. Nas instalações públicas, pode envolver equipamentos economizadores, medição e controle de vazamentos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 11 (PDF)">11</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 18 (PDF)">18</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=21" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 21 (PDF)">21</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-emprego-formal" data-term-initial="E" data-term-material="caderno-ods-8">
+          <h3>Emprego formal</h3>
+          <p class="termo-definicao">Vínculo de trabalho registrado que assegura acesso à proteção trabalhista e previdenciária correspondente. A formalização é uma dimensão da qualidade do trabalho, acompanhada de remuneração, jornada, segurança e outros direitos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-energia" data-term-initial="E" data-term-material="caderno-ods-7">
+          <h3>Energia</h3>
+          <p class="termo-definicao">Grandeza associada à realização de trabalho ou à transferência de calor. No acompanhamento do consumo elétrico, é usualmente expressa em quilowatt-hora (kWh); não se confunde com a potência dos equipamentos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -796,7 +1116,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-equidade-de-genero-no-trabalho" data-term-initial="E" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-equidade-de-genero-no-trabalho" data-term-initial="E" data-term-material="agu-2025 caderno-ods-5">
           <h3>Equidade de gênero no trabalho</h3>
           <p class="termo-definicao">Ações para ampliar a participação, a ascensão profissional e a igualdade de oportunidades e remuneração entre mulheres e homens. Abrangem também prevenção do assédio e medidas de saúde e segurança que considerem diferenças entre gêneros.</p>
           <div class="termo-fontes">
@@ -805,9 +1125,15 @@
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=170" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 170 (PDF)">170</a></dd></div>
           </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 5: Igualdade de gênero</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=22" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 22 (PDF)">22</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_5_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-equipamento-de-protecao-individual" data-term-initial="E" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-equipamento-de-protecao-individual" data-term-initial="E" data-term-material="agu-2025 caderno-ods-8">
           <h3>Equipamento de Proteção Individual (EPI)</h3>
           <p class="termo-definicao">Equipamento de uso individual destinado à proteção do trabalhador contra riscos da atividade. O guia orienta verificar a regulamentação do Ministério do Trabalho e, quando aplicável, do Inmetro, além das obrigações de fornecimento na execução dos serviços.</p>
           <div class="termo-fontes">
@@ -816,9 +1142,27 @@
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=29" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 29 (PDF)">29</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=82" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 82 (PDF)">82</a></dd></div>
           </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=21" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 21 (PDF)">21</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-esgotamento-sanitario" data-term-initial="E" data-term-material="agu-2024">
+        <article class="termo-card" id="termo-escala-de-experiencia-de-inseguranca-alimentar" data-term-initial="E" data-term-material="caderno-ods-2">
+          <h3>Escala de Experiência de Insegurança Alimentar (FIES)</h3>
+          <p class="termo-definicao">Instrumento que identifica restrições de acesso à alimentação a partir das experiências relatadas pelas pessoas. Permite reconhecer insegurança alimentar mesmo quando a oferta agregada de alimentos é suficiente.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/#p=11" aria-label="SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-esgotamento-sanitario" data-term-initial="E" data-term-material="agu-2024 caderno-ods-6">
           <h3>Esgotamento sanitário</h3>
           <p class="termo-definicao">Serviço que abrange coleta, transporte, tratamento e destinação adequada dos esgotos sanitários, desde as ligações prediais. Pode envolver produção de água de reúso ou lançamento ambientalmente adequado, dentro dos requisitos aplicáveis ao saneamento.</p>
           <div class="termo-fontes">
@@ -826,6 +1170,24 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2024</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2024.pdf#page=209" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed., página 209 (PDF)">209</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-estresse-hidrico" data-term-initial="E" data-term-material="caderno-ods-6">
+          <h3>Estresse hídrico</h3>
+          <p class="termo-definicao">Indicador da pressão das retiradas de água doce sobre os recursos disponíveis, levando em conta as necessidades de vazão ambiental. Integra o acompanhamento da sustentabilidade do uso da água no ODS 6.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=16" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 16 (PDF)">16</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -840,7 +1202,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-etiqueta-nacional-de-conservacao-de-energia" data-term-initial="E" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-etiqueta-nacional-de-conservacao-de-energia" data-term-initial="E" data-term-material="agu-2025 caderno-ods-7">
           <h3>Etiqueta Nacional de Conservação de Energia (ENCE)</h3>
           <p class="termo-definicao">Etiqueta do Inmetro que informa o consumo e a classe de eficiência energética de máquinas e aparelhos abrangidos. Na aquisição ou locação federal, o guia descreve a preferência pela classe A e a alternativa prevista quando faltam fornecedores suficientes.</p>
           <div class="termo-fontes">
@@ -848,6 +1210,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=87" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 87 (PDF)">87</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=88" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 88 (PDF)">88</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -858,7 +1226,7 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-F">F</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">3 termos</span>
+          <span class="letra-contagem">4 termos</span>
         </div>
         <div class="termo-grid">
         <article class="termo-card" id="termo-ficha-tecnica-de-enquadramento" data-term-initial="F" data-term-material="agu-2025">
@@ -891,6 +1259,18 @@
             <div><dt>Material</dt><dd>PGE-SP — Cartilha de Contratações Sustentáveis</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Cartilha_Contratacoes_Sustentaveis_PGE.pdf#page=32" aria-label="PGE-SP — Cartilha de Contratações Sustentáveis, página 32 (PDF)">32</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-fome" data-term-initial="F" data-term-material="caderno-ods-2">
+          <h3>Fome</h3>
+          <p class="termo-definicao">Privação alimentar que não decorre apenas da quantidade de alimentos disponíveis. Pode resultar de restrições de renda, desigualdades de acesso, instabilidade do abastecimento e fragilidades nos sistemas de provisão de alimentos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/#p=10" aria-label="SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável, página 10 (visualizador)">10</a>, <a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/#p=11" aria-label="SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -943,9 +1323,81 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-I">I</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">2 termos</span>
+          <span class="letra-contagem">8 termos</span>
         </div>
         <div class="termo-grid">
+        <article class="termo-card" id="termo-igualdade-de-genero" data-term-initial="I" data-term-material="caderno-ods-5">
+          <h3>Igualdade de gênero</h3>
+          <p class="termo-definicao">Condição em que o reconhecimento de direitos se acompanha de oportunidades e meios efetivos para exercê-los. Envolve distribuição de recursos, reconhecimento social, participação nas decisões e enfrentamento das desigualdades no trabalho e da violência.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 5: Igualdade de gênero</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_5_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-indice-de-pobreza-multidimensional" data-term-initial="I" data-term-material="caderno-ods-1">
+          <h3>Índice de Pobreza Multidimensional (IPM)</h3>
+          <p class="termo-definicao">Indicador que combina a proporção de pessoas em pobreza multidimensional e a intensidade das privações que enfrentam. Considera dimensões de saúde, educação e padrão de vida; sua redução representa melhora nas condições avaliadas.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 1: Erradicação da pobreza</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/rloi/#p=16" aria-label="SGGD-SP — Caderno ODS 1: Erradicação da pobreza, página 16 (visualizador)">16</a>, <a href="https://online.fliphtml5.com/kpxxz/rloi/#p=18" aria-label="SGGD-SP — Caderno ODS 1: Erradicação da pobreza, página 18 (visualizador)">18</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/rloi/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-informalidade" data-term-initial="I" data-term-material="caderno-ods-8">
+          <h3>Informalidade</h3>
+          <p class="termo-definicao">Situação de ocupação sem registro ou sem a cobertura de proteção social correspondente. No acompanhamento do ODS 8, é distinta da desocupação e ajuda a avaliar a qualidade da inserção no mercado de trabalho.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-iniquidades-em-saude" data-term-initial="I" data-term-material="caderno-ods-3">
+          <h3>Iniquidades em saúde</h3>
+          <p class="termo-definicao">Desigualdades sistemáticas de saúde entre grupos populacionais, associadas a diferenças de exposição a riscos, prevenção, continuidade do cuidado e proteção social. Evidenciam limites de políticas centradas apenas na oferta assistencial.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 3: Saúde e bem-estar</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/#p=11" aria-label="SGGD-SP — Caderno ODS 3: Saúde e bem-estar, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-intensidade-de-consumo-hidrico" data-term-initial="I" data-term-material="caderno-ods-6">
+          <h3>Intensidade de consumo hídrico</h3>
+          <p class="termo-definicao">Volume de água consumido por unidade de utilização ou serviço, como litros por ocupante-dia, aluno-dia ou leito-dia. A comparação entre períodos exige considerar ocupação, sazonalidade e condições de uso.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=21" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 21 (PDF)">21</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-intensidade-energetica" data-term-initial="I" data-term-material="caderno-ods-7">
+          <h3>Intensidade energética</h3>
+          <p class="termo-definicao">Quantidade de energia consumida por unidade de atividade ou de serviço prestado. Sua aplicação depende de uma unidade de referência definida e de condições comparáveis de operação.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 18 (PDF)">18</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-iso-14001" data-term-initial="I" data-term-material="pge-sp">
           <h3>ISO 14001</h3>
           <p class="termo-definicao">Referência internacional para sistemas de gestão ambiental das organizações. A cartilha associa sua certificação à definição de políticas, identificação de impactos, responsabilidades, metas mensuráveis, monitoramento, melhoria contínua e realização de auditorias internas e externas.</p>
@@ -1051,7 +1503,7 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-M">M</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">7 termos</span>
+          <span class="letra-contagem">10 termos</span>
         </div>
         <div class="termo-grid">
         <article class="termo-card" id="termo-manutencao-preventiva" data-term-initial="M" data-term-material="tcesp">
@@ -1076,6 +1528,42 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-matriz-eletrica" data-term-initial="M" data-term-material="caderno-ods-7">
+          <h3>Matriz elétrica</h3>
+          <p class="termo-definicao">Composição das fontes utilizadas no suprimento de eletricidade. Distingue-se da matriz energética, que também considera combustíveis e outros usos de energia.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-matriz-energetica" data-term-initial="M" data-term-material="caderno-ods-7">
+          <h3>Matriz energética</h3>
+          <p class="termo-definicao">Conjunto das fontes de energia utilizadas em diferentes atividades, incluindo eletricidade, transportes e usos térmicos. Sua composição abrange um universo mais amplo que o da matriz elétrica.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-medicao-e-verificacao" data-term-initial="M" data-term-material="caderno-ods-7">
+          <h3>Medição e verificação (M&amp;V)</h3>
+          <p class="termo-definicao">Procedimentos para apurar o resultado de intervenções de eficiência, comparando o consumo observado com uma referência ajustada às condições de operação. O plano define limites da avaliação, instrumentos, ajustes, incertezas e critérios de aceitação.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=23" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 23 (PDF)">23</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-mercurio-metalico" data-term-initial="M" data-term-material="agu-2025">
           <h3>Mercúrio metálico</h3>
           <p class="termo-definicao">Forma metálica do mercúrio, substância de risco à saúde e ao meio ambiente. O guia descreve a habilitação perante o Ibama e os controles documentais das operações abrangidas pela Instrução Normativa Ibama nº 26/2024.</p>
@@ -1087,7 +1575,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-microgeracao-e-minigeracao-distribuida" data-term-initial="M" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-microgeracao-e-minigeracao-distribuida" data-term-initial="M" data-term-material="agu-2025 caderno-ods-7">
           <h3>Microgeração e minigeração distribuída</h3>
           <p class="termo-definicao">Geração de energia elétrica pelo próprio consumidor a partir de fontes renováveis, como painéis solares fotovoltaicos, com compensação da energia injetada na rede pelo Sistema de Compensação de Energia Elétrica — SCEE (Lei nº 14.300/2022). A implantação de energia fotovoltaica em prédios públicos é indicada pelo Guia AGU como boa prática de gestão pública sustentável.</p>
           <div class="termo-fontes">
@@ -1095,6 +1583,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=149" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 149 (PDF)">149</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=150" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 150 (PDF)">150</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1181,7 +1675,7 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-P">P</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">15 termos</span>
+          <span class="letra-contagem">19 termos</span>
         </div>
         <div class="termo-grid">
         <article class="termo-card" id="termo-plano-de-gerenciamento-de-residuos-da-construcao-civil" data-term-initial="P" data-term-material="agu-2025">
@@ -1228,6 +1722,30 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-pobreza-energetica" data-term-initial="P" data-term-material="caderno-ods-7">
+          <h3>Pobreza energética</h3>
+          <p class="termo-definicao">Insuficiência de acesso aos serviços energéticos necessários à vida cotidiana. Pode ocorrer por falta de fornecimento, custo excessivo ou instalações inadequadas, mesmo quando existe conexão à rede.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=11" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 11 (PDF)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-pobreza-multidimensional" data-term-initial="P" data-term-material="caderno-ods-1">
+          <h3>Pobreza multidimensional</h3>
+          <p class="termo-definicao">Situação de privação que envolve, além da renda, condições de saúde, educação e padrão de vida. Essa abordagem permite avaliar como serviços públicos e contratações podem contribuir para enfrentar diferentes dimensões da pobreza.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 1: Erradicação da pobreza</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/rloi/#p=16" aria-label="SGGD-SP — Caderno ODS 1: Erradicação da pobreza, página 16 (visualizador)">16</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/rloi/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-politica-nacional-de-residuos-solidos" data-term-initial="P" data-term-material="agu-2025">
           <h3>Política Nacional de Resíduos Sólidos (PNRS)</h3>
           <p class="termo-definicao">Lei que organiza a gestão de resíduos no Brasil sob a responsabilidade compartilhada entre poder público, empresas e cidadãos (Lei 12.305/2010). Fixa a ordem de prioridade: não geração, redução, reutilização, reciclagem, tratamento e, por último, disposição final ambientalmente adequada dos rejeitos.</p>
@@ -1239,6 +1757,18 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-potencia" data-term-initial="P" data-term-material="caderno-ods-7">
+          <h3>Potência</h3>
+          <p class="termo-definicao">Taxa de transformação ou transferência de energia ao longo do tempo, usualmente expressa em quilowatts (kW). A potência instalada indica capacidade, mas não determina, sozinha, a quantidade de energia efetivamente gerada ou consumida.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=17" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 17 (PDF)">17</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-processo-produtivo-basico" data-term-initial="P" data-term-material="agu-2025">
           <h3>Processo Produtivo Básico (PPB)</h3>
           <p class="termo-definicao">Conjunto mínimo de operações fabris que caracteriza a industrialização de um produto. No regime descrito pelo guia, pode ser usado, conforme a regulamentação, para enquadrar um produto manufaturado como nacional para as margens de preferência.</p>
@@ -1247,6 +1777,18 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=37" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 37 (PDF)">37</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=38" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 38 (PDF)">38</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=39" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 39 (PDF)">39</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-produtividade-do-trabalho" data-term-initial="P" data-term-material="caderno-ods-8">
+          <h3>Produtividade do trabalho</h3>
+          <p class="termo-definicao">Relação entre o produto gerado e o número de pessoas ocupadas ou de horas trabalhadas. É uma dimensão do desempenho econômico que deve ser analisada juntamente com as condições de trabalho e o uso de recursos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1294,7 +1836,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-programa-brasileiro-de-etiquetagem" data-term-initial="P" data-term-material="agu-2024">
+        <article class="termo-card" id="termo-programa-brasileiro-de-etiquetagem" data-term-initial="P" data-term-material="agu-2024 caderno-ods-7">
           <h3>Programa Brasileiro de Etiquetagem (PBE)</h3>
           <p class="termo-definicao">Programa de etiquetagem usado para informar e comparar o desempenho energético de produtos regulamentados. Nas compras de máquinas e aparelhos abrangidos, as informações de classe e consumo apoiam a definição e a verificação das exigências.</p>
           <div class="termo-fontes">
@@ -1302,6 +1844,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2024</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2024.pdf#page=70" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 7ª ed., página 70 (PDF)">70</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1356,7 +1904,7 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-R">R</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">24 termos</span>
+          <span class="letra-contagem">26 termos</span>
         </div>
         <div class="termo-grid">
         <article class="termo-card" id="termo-racionalizacao-do-consumo-de-papel" data-term-initial="R" data-term-material="tcesp">
@@ -1436,7 +1984,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-remuneracao-variavel" data-term-initial="R" data-term-material="pge-sp">
+        <article class="termo-card" id="termo-remuneracao-variavel" data-term-initial="R" data-term-material="pge-sp caderno-ods-6 caderno-ods-7">
           <h3>Remuneração variável</h3>
           <p class="termo-definicao">Forma de pagamento vinculada ao desempenho do contratado, com metas previamente definidas no edital e no contrato. A cartilha menciona padrões de qualidade, sustentabilidade socioambiental e prazos de entrega como parâmetros dessa avaliação.</p>
           <div class="termo-fontes">
@@ -1444,6 +1992,30 @@
             <div><dt>Material</dt><dd>PGE-SP — Cartilha de Contratações Sustentáveis</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Cartilha_Contratacoes_Sustentaveis_PGE.pdf#page=51" aria-label="PGE-SP — Cartilha de Contratações Sustentáveis, página 51 (PDF)">51</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=23" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 23 (PDF)">23</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=23" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 23 (PDF)">23</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-renovabilidade" data-term-initial="R" data-term-material="caderno-ods-7">
+          <h3>Renovabilidade</h3>
+          <p class="termo-definicao">Capacidade de uma fonte de energia se recompor naturalmente em prazo compatível com sua utilização. A renovabilidade não elimina a necessidade de avaliar emissões, materiais, ocupação do solo e resíduos ao longo do ciclo de vida.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1458,7 +2030,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-reserva-de-vagas-para-mulheres-vitimas-de-violencia-domestica" data-term-initial="R" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-reserva-de-vagas-para-mulheres-vitimas-de-violencia-domestica" data-term-initial="R" data-term-material="agu-2025 caderno-ods-5">
           <h3>Reserva de vagas para mulheres vítimas de violência doméstica</h3>
           <p class="termo-definicao">Reserva de pelo menos 8% das vagas em contratos federais abrangidos de serviços contínuos com dedicação exclusiva de mão de obra e 25 ou mais colaboradores. O guia descreve as condições de aplicação, as beneficiárias e a manutenção da reserva durante a execução.</p>
           <div class="termo-fontes">
@@ -1466,6 +2038,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=169" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 169 (PDF)">169</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=170" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 170 (PDF)">170</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 5: Igualdade de gênero</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_5_SGGD.pdf#page=22" aria-label="SGGD-SP — Caderno ODS 5: Igualdade de gênero, página 22 (PDF)">22</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_5_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1590,6 +2168,18 @@
           </dl>
           </div>
         </article>
+        <article class="termo-card" id="termo-resiliencia-energetica" data-term-initial="R" data-term-material="caderno-ods-7">
+          <h3>Resiliência energética</h3>
+          <p class="termo-definicao">Capacidade de manter ou recuperar o funcionamento de serviços diante de interrupções ou outras perturbações do suprimento. Em instalações críticas, envolve examinar autonomia, cargas essenciais, armazenamento e alimentação de emergência.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=17" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 17 (PDF)">17</a>, <a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 18 (PDF)">18</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-resolucao-da-diretoria-colegiada" data-term-initial="R" data-term-material="agu-2025">
           <h3>Resolução da Diretoria Colegiada (RDC)</h3>
           <p class="termo-definicao">Tipo de ato normativo da Diretoria Colegiada da Anvisa. Nos exemplos do guia, as RDCs disciplinam boas práticas, regularização de produtos sujeitos à vigilância sanitária e procedimentos como o gerenciamento de resíduos de serviços de saúde.</p>
@@ -1601,7 +2191,7 @@
           </dl>
           </div>
         </article>
-        <article class="termo-card" id="termo-reuso-de-agua" data-term-initial="R" data-term-material="tcesp">
+        <article class="termo-card" id="termo-reuso-de-agua" data-term-initial="R" data-term-material="tcesp caderno-ods-6">
           <h3>Reúso de água</h3>
           <p class="termo-definicao">Aproveitamento de água após tratamento compatível com sua finalidade. O manual sugere avaliar sistemas de captação e tratamento de águas servidas ou de esgoto para produzir água não potável e reduzir o consumo.</p>
           <div class="termo-fontes">
@@ -1609,6 +2199,12 @@
             <div><dt>Material</dt><dd>TCESP — Manual de Gestão Sustentável</dd></div>
             <div><dt>Ano</dt><dd>2018</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Manual-Sustentabilidade-TCESP.pdf#page=19" aria-label="TCESP — Manual de Gestão Sustentável, página 19 (PDF)">19</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=18" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 18 (PDF)">18</a>, <a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1630,10 +2226,10 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-S">S</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">8 termos</span>
+          <span class="letra-contagem">11 termos</span>
         </div>
         <div class="termo-grid">
-        <article class="termo-card" id="termo-saneamento-basico" data-term-initial="S" data-term-material="agu-2025">
+        <article class="termo-card" id="termo-saneamento-basico" data-term-initial="S" data-term-material="agu-2025 caderno-ods-6">
           <h3>Saneamento básico</h3>
           <p class="termo-definicao">Conjunto de serviços públicos, infraestruturas e instalações operacionais de abastecimento de água potável, esgotamento sanitário, limpeza urbana e manejo de resíduos sólidos, e drenagem e manejo das águas pluviais urbanas (Lei nº 11.445/2007, art. 3º).</p>
           <div class="termo-fontes">
@@ -1641,6 +2237,12 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Página do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=231" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 231 (PDF)">231</a></dd></div>
+          </dl>
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 6: Água potável e saneamento</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_6_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 6: Água potável e saneamento, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_6_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1652,6 +2254,42 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=131" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 131 (PDF)">131</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=132" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 132 (PDF)">132</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-saude-e-bem-estar" data-term-initial="S" data-term-material="caderno-ods-3">
+          <h3>Saúde e bem-estar</h3>
+          <p class="termo-definicao">Condição multidimensional influenciada pelas circunstâncias de vida, pelo ambiente e pela organização das políticas públicas. Sua promoção envolve prevenção, equidade, segurança sanitária e acesso ao cuidado, além do atendimento de doenças.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 3: Saúde e bem-estar</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/#p=10" aria-label="SGGD-SP — Caderno ODS 3: Saúde e bem-estar, página 10 (visualizador)">10</a>, <a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/#p=11" aria-label="SGGD-SP — Caderno ODS 3: Saúde e bem-estar, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_3_SGGD-aUMt/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-seguranca-alimentar-e-nutricional" data-term-initial="S" data-term-material="caderno-ods-2">
+          <h3>Segurança alimentar e nutricional</h3>
+          <p class="termo-definicao">Condição de acesso físico e econômico a alimentos adequados, seguros e nutritivos, com regularidade ao longo do tempo. Envolve tanto a disponibilidade dos alimentos quanto as condições efetivas de acesso e utilização.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável</dd></div>
+            <div><dt>Ano</dt><dd>2025</dd></div>
+            <div><dt>Página do visualizador</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/#p=11" aria-label="SGGD-SP — Caderno ODS 2: Fome zero e agricultura sustentável, página 11 (visualizador)">11</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://online.fliphtml5.com/kpxxz/Caderno_ODS_1_SGGD/">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-selo-procel" data-term-initial="S" data-term-material="caderno-ods-7">
+          <h3>Selo Procel</h3>
+          <p class="termo-definicao">Endosso voluntário relacionado ao desempenho energético de produtos. Distingue-se dos requisitos mínimos obrigatórios e da informação comparativa da ENCE/PBE; sua utilização nas contratações deve considerar os meios de comprovação admitidos e a equivalência pertinente.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=24" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 24 (PDF)">24</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>
@@ -1728,9 +2366,21 @@
         <div class="letra-head">
           <h2 class="letra-marca" id="titulo-letra-T">T</h2>
           <span class="letra-linha" aria-hidden="true"></span>
-          <span class="letra-contagem">3 termos</span>
+          <span class="letra-contagem">7 termos</span>
         </div>
         <div class="termo-grid">
+        <article class="termo-card" id="termo-taxa-de-autoconsumo" data-term-initial="T" data-term-material="caderno-ods-7">
+          <h3>Taxa de autoconsumo</h3>
+          <p class="termo-definicao">Proporção da energia gerada no próprio local que é utilizada na unidade, em relação ao total gerado. Exige medição que permita distinguir geração, consumo e energia enviada à rede, evitando dupla contagem.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 7: Energia limpa e acessível</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_7_SGGD.pdf#page=21" aria-label="SGGD-SP — Caderno ODS 7: Energia limpa e acessível, página 21 (PDF)">21</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_7_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
         <article class="termo-card" id="termo-tco-certified" data-term-initial="T" data-term-material="pge-sp">
           <h3>TCO Certified</h3>
           <p class="termo-definicao">Certificação de sustentabilidade de produtos de tecnologia, como computadores, monitores, tablets e smartphones. A cartilha destaca critérios de eficiência energética, ergonomia, durabilidade e reciclabilidade, com verificação independente antes e depois da certificação.</p>
@@ -1761,6 +2411,42 @@
             <div><dt>Material</dt><dd>AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed.</dd></div>
             <div><dt>Ano</dt><dd>2025</dd></div>
             <div><dt>Páginas do PDF</dt><dd><a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=48" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 48 (PDF)">48</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=49" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 49 (PDF)">49</a>, <a href="assets/documents/Guia_Nacional_Contratacoes_Sustentaveis_AGU_2025.pdf#page=50" aria-label="AGU — Guia Nacional de Contratações Sustentáveis, 8ª ed., página 50 (PDF)">50</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-trabalho-analogo-ao-de-escravo" data-term-initial="T" data-term-material="caderno-ods-8">
+          <h3>Trabalho análogo ao de escravo</h3>
+          <p class="termo-definicao">Exploração caracterizada por trabalho forçado, jornada exaustiva, condições degradantes ou restrição de locomoção, conforme o enquadramento legal. O caderno relaciona sua prevenção à proteção do trabalho nas contratações públicas.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-trabalho-decente" data-term-initial="T" data-term-material="caderno-ods-8">
+          <h3>Trabalho decente</h3>
+          <p class="termo-definicao">Trabalho produtivo e adequadamente remunerado, exercido com liberdade, equidade, segurança e dignidade. Abrange emprego, direitos no trabalho, proteção social e diálogo social, indo além da existência de um vínculo formal.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
+          </dl>
+          </div>
+        </article>
+        <article class="termo-card" id="termo-trabalho-infantil" data-term-initial="T" data-term-material="caderno-ods-8">
+          <h3>Trabalho infantil</h3>
+          <p class="termo-definicao">Trabalho realizado abaixo da idade mínima legal ou em condições proibidas para crianças e adolescentes. O caderno destaca a vedação ao trabalho de menores de 16 anos, ressalvada a aprendizagem a partir dos 14 anos.</p>
+          <div class="termo-fontes">
+          <dl class="termo-fonte">
+            <div><dt>Material</dt><dd>SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Página do PDF</dt><dd><a href="assets/documents/Caderno_ODS_8_SGGD.pdf#page=10" aria-label="SGGD-SP — Caderno ODS 8: Trabalho decente e crescimento econômico, página 10 (PDF)">10</a></dd></div>
+            <div><dt>Publicação</dt><dd><a href="https://compras.sp.gov.br/wp-content/uploads/2026/11/Caderno_ODS_8_SGGD.pdf">Acessar caderno oficial</a></dd></div>
           </dl>
           </div>
         </article>

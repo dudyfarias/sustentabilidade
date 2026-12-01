@@ -65,6 +65,7 @@ Os seis exemplos têm páginas próprias, com fontes e orientações. O conteúd
 ## Documentação
 
 - A base do glossário está em `data/glossario.json`. Execute `node scripts/gerar-glossario.mjs` após editar a base e `node scripts/gerar-glossario.mjs --check` para conferir a página gerada. As páginas citadas seguem a numeração física dos PDFs.
+- Os oito Cadernos ODS têm cadastro em `data/glossario-cadernos.json`, filtros individuais e verbetes próprios (`tipo: publicacao`). Referências FlipHTML5 usam a página do visualizador (`#p=`); PDFs usam a página física (`#page=`). Os cadernos 1–4 foram publicados em 2025, embora o caderno 1 indique referência 2026. Os PDFs 5–8 foram conferidos e estão em `assets/documents`. Os cadernos 6 e 7, versão 1.1 de 2026, foram lidos a partir dos PDFs fornecidos pelo usuário, ambos com 26 páginas físicas. O glossário inclui 19 conceitos adicionais extraídos desses dois cadernos, referências complementares nos termos existentes e seus verbetes de publicação completos.
 - [`HANDOFF.md`](./HANDOFF.md) — modelo de dados, endpoints sugeridos e pontos de integração para o time de backend
 - [`design-qa.md`](./design-qa.md) — estado da implementação e verificações realizadas
 
