@@ -816,6 +816,13 @@
     .about-collection-callout h3{margin:0;font-size:11.5px}
     .about-collection-callout p{margin:4px 0 0;max-width:650px;color:#5A6165;font-size:9.5px;line-height:1.6}
     .about-collection-callout .ref-link{margin:0;padding:0;white-space:nowrap}
+    .about-platforms{padding:2px 15px 15px;scroll-margin-top:100px}
+    .about-platforms>h3{margin:0 0 10px;color:var(--green);font-size:14px}
+    .about-platforms-list.refs{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin:0;padding:0;list-style:none}
+    .about-platforms-list .ref-card{min-height:0}
+    .about-platforms-list h4{margin:0}
+    .about-platforms-list .ref-link{margin:0;padding:0;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+    .about-platforms-list .ref-card p{font-size:12px}
 
     .contact-wrap{padding:0 15px 16px}
     .contact-box{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden}
